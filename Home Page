@@ -1,0 +1,1130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>The Hunter Team · Globe Life American Income Division</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=Oswald:wght@300;400;500;600;700&family=Lora:ital,wght@0,400;0,600;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet"/>
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --garnet:#6B0F1A;--garnet2:#8B1A27;--garnet3:#3D080F;
+  --gold:#C8972A;--gold2:#E8B840;--gold3:#A07820;
+  --forest:#1E3320;--pine:#2A4030;--sage:#3D5C3A;
+  --bark:#120D07;--earth:#1E1408;--leather:#5C3D1A;
+  --fog:#8A9078;--cream:#F2EDD8;--offwhite:#EDE8D4;--white:#FAF8F2;
+  --gl-blue:#003087;--gl-green:#007A3D;
+}
+html{scroll-behavior:smooth}
+body{background:var(--bark);color:var(--white);font-family:'DM Sans',sans-serif;overflow-x:hidden}
+body::before{content:'';position:fixed;inset:0;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 512 512' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.04'/%3E%3C/svg%3E");pointer-events:none;z-index:0;opacity:.7}
+
+/* UTILS */
+.eyebrow{display:inline-flex;align-items:center;gap:12px;font-size:10px;letter-spacing:.32em;text-transform:uppercase;color:var(--gold);font-weight:500;margin-bottom:20px}
+.eyebrow::before{content:'';display:block;width:28px;height:1px;background:var(--gold);opacity:.6}
+.center{text-align:center}.center .eyebrow{justify-content:center}
+.si{max-width:1180px;margin:0 auto;padding:0 64px}
+.btn-garnet{font-family:'Oswald',sans-serif;font-size:12px;letter-spacing:.2em;text-transform:uppercase;background:var(--garnet);color:var(--cream);padding:14px 36px;text-decoration:none;font-weight:600;border:1px solid rgba(200,151,42,.3);clip-path:polygon(0 0,calc(100% - 8px) 0,100% 8px,100% 100%,8px 100%,0 calc(100% - 8px));transition:background .2s,transform .18s;display:inline-block}
+.btn-garnet:hover{background:var(--garnet2);transform:translateY(-2px)}
+.btn-gold{font-family:'Oswald',sans-serif;font-size:12px;letter-spacing:.2em;text-transform:uppercase;background:var(--gold);color:var(--bark);padding:14px 36px;text-decoration:none;font-weight:700;clip-path:polygon(0 0,calc(100% - 8px) 0,100% 8px,100% 100%,8px 100%,0 calc(100% - 8px));transition:background .2s,transform .18s;display:inline-block}
+.btn-gold:hover{background:var(--gold2);transform:translateY(-2px)}
+.btn-ghost{font-family:'Oswald',sans-serif;font-size:12px;letter-spacing:.2em;text-transform:uppercase;background:transparent;color:var(--cream);padding:14px 36px;text-decoration:none;font-weight:500;border:1px solid rgba(242,237,216,.22);transition:border-color .2s,color .2s,transform .18s;display:inline-block}
+.btn-ghost:hover{border-color:var(--gold);color:var(--gold);transform:translateY(-2px)}
+.btn-cream{font-family:'Oswald',sans-serif;font-size:12px;letter-spacing:.2em;text-transform:uppercase;background:var(--cream);color:var(--garnet);padding:14px 36px;text-decoration:none;font-weight:700;clip-path:polygon(0 0,calc(100% - 8px) 0,100% 8px,100% 100%,8px 100%,0 calc(100% - 8px));transition:background .2s,transform .18s;display:inline-block}
+.btn-cream:hover{background:var(--white);transform:translateY(-2px)}
+
+/* ══ NAV ══ */
+nav{position:fixed;top:0;left:0;right:0;z-index:200;display:flex;align-items:center;justify-content:space-between;padding:20px 64px;background:linear-gradient(to bottom,rgba(18,13,7,.97) 0%,rgba(18,13,7,.85) 60%,transparent 100%)}
+.logo-wrap{text-decoration:none;display:flex;flex-direction:column;gap:2px}
+.logo-main{font-family:'Oswald',sans-serif;font-size:20px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--white)}
+.logo-main em{color:var(--gold);font-style:normal}
+.logo-sub{font-size:9px;letter-spacing:.24em;text-transform:uppercase;color:var(--fog)}
+.nav-links{display:flex;gap:24px;list-style:none}
+.nav-links a{font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--fog);text-decoration:none;transition:color .2s}
+.nav-links a:hover{color:var(--gold)}
+.nav-btn{font-family:'Oswald',sans-serif;font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--bark);background:var(--gold);padding:9px 22px;text-decoration:none;font-weight:600;clip-path:polygon(0 0,calc(100% - 7px) 0,100% 7px,100% 100%,7px 100%,0 calc(100% - 7px));transition:background .2s}
+.nav-btn:hover{background:var(--gold2)}
+
+/* ══ HERO ══ */
+.hero{position:relative;min-height:100vh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:150px 40px 190px;overflow:hidden}
+.hero-bg{position:absolute;inset:0;z-index:1;background:radial-gradient(ellipse 80% 55% at 50% 30%,rgba(107,15,26,.38) 0%,transparent 68%),radial-gradient(ellipse 55% 40% at 15% 85%,rgba(30,51,32,.55) 0%,transparent 60%),radial-gradient(ellipse 50% 40% at 85% 80%,rgba(30,51,32,.45) 0%,transparent 60%),linear-gradient(160deg,var(--bark) 0%,var(--earth) 50%,var(--bark) 100%)}
+.glow{position:absolute;border-radius:50%;filter:blur(150px);pointer-events:none;z-index:2}
+.g1{width:650px;height:380px;background:rgba(107,15,26,.42);top:-60px;left:-120px}
+.g2{width:520px;height:380px;background:rgba(30,51,32,.55);bottom:80px;right:-80px}
+.g3{width:280px;height:280px;background:rgba(200,151,42,.06);top:38%;left:50%;transform:translateX(-50%)}
+.treeline{position:absolute;bottom:0;left:0;right:0;z-index:3;pointer-events:none}
+.scope-outer{position:absolute;z-index:4;width:min(720px,92vw);height:min(720px,92vw);border-radius:50%;border:1px solid rgba(200,151,42,.06);top:50%;left:50%;transform:translate(-50%,-52%);pointer-events:none}
+.scope-c1{position:absolute;z-index:4;width:min(580px,75vw);height:min(580px,75vw);border-radius:50%;border:1px solid rgba(200,151,42,.2);top:50%;left:50%;transform:translate(-50%,-52%);animation:scopePulse 5s ease-in-out infinite;pointer-events:none}
+.scope-c1::after{content:'';position:absolute;inset:0;background:linear-gradient(to right,transparent calc(50% - .5px),rgba(200,151,42,.22) calc(50% - .5px),rgba(200,151,42,.22) calc(50% + .5px),transparent calc(50% + .5px)),linear-gradient(to bottom,transparent calc(50% - .5px),rgba(200,151,42,.22) calc(50% - .5px),rgba(200,151,42,.22) calc(50% + .5px),transparent calc(50% + .5px));border-radius:50%}
+.scope-dot{position:absolute;z-index:5;width:26px;height:26px;border-radius:50%;border:1px solid rgba(200,151,42,.45);top:50%;left:50%;transform:translate(-50%,-52%);pointer-events:none}
+@keyframes scopePulse{0%,100%{opacity:1}50%{opacity:.5}}
+.hero-content{position:relative;z-index:10;max-width:920px}
+.hero-pre{display:inline-flex;align-items:center;gap:14px;font-size:10px;letter-spacing:.35em;text-transform:uppercase;color:var(--gold);font-weight:500;margin-bottom:30px;opacity:0;animation:fadeDown .8s ease .2s both}
+.hero-pre::before,.hero-pre::after{content:'';display:block;width:32px;height:1px;background:var(--gold);opacity:.5}
+h1.hh{font-family:'Oswald',sans-serif;font-size:clamp(74px,12vw,156px);font-weight:700;letter-spacing:.05em;text-transform:uppercase;line-height:.88;color:var(--white);opacity:0;animation:fadeUp 1s ease .35s both}
+h1.hh .gold{color:var(--gold);display:block}
+.trow{display:flex;align-items:flex-start;justify-content:center;gap:0;margin:46px auto 0;max-width:840px;opacity:0;animation:fadeUp .9s ease .68s both}
+.tp{flex:1;display:flex;flex-direction:column;align-items:center;gap:10px;padding:0 22px}
+.ti{width:44px;height:44px;border:1px solid rgba(200,151,42,.28);display:flex;align-items:center;justify-content:center;background:rgba(107,15,26,.28)}
+.ti svg{width:20px;height:20px;stroke:var(--gold);fill:none;stroke-width:1.5}
+.tw{font-family:'Oswald',sans-serif;font-size:clamp(12px,1.7vw,16px);font-weight:600;letter-spacing:.15em;text-transform:uppercase;color:var(--white);text-align:center}
+.td{font-family:'Lora',serif;font-size:clamp(11px,1.1vw,13px);font-style:italic;color:var(--fog);line-height:1.6;text-align:center}
+.ts{width:1px;height:66px;align-self:center;margin-top:-4px;background:linear-gradient(to bottom,transparent,rgba(200,151,42,.32),transparent);flex-shrink:0}
+.hctas{display:flex;gap:16px;justify-content:center;flex-wrap:wrap;margin-top:50px;opacity:0;animation:fadeUp .9s ease .92s both}
+.hstrip{position:absolute;bottom:0;left:0;right:0;z-index:20;display:grid;grid-template-columns:repeat(5,1fr);border-top:1px solid rgba(200,151,42,.1);opacity:0;animation:fadeIn 1s ease 1.15s both}
+.hsi{display:flex;align-items:center;gap:12px;padding:16px 22px;border-right:1px solid rgba(200,151,42,.08);background:rgba(18,13,7,.8);backdrop-filter:blur(10px)}
+.hsi:last-child{border-right:none}
+.hsin{font-family:'Oswald',sans-serif;font-size:26px;font-weight:700;color:var(--gold);line-height:1;flex-shrink:0}
+.hsin sup{font-size:.45em;color:var(--gold2)}
+.hsil strong{display:block;font-size:10px;font-weight:500;letter-spacing:.1em;text-transform:uppercase;color:var(--white)}
+.hsil span{font-size:9px;color:var(--fog);letter-spacing:.04em}
+
+/* ══ TRUST BAND ══ */
+.trust-band{background:rgba(200,151,42,.06);border-top:1px solid rgba(200,151,42,.12);border-bottom:1px solid rgba(200,151,42,.12);padding:24px 0;overflow:hidden}
+.tbi{display:flex;align-items:center;gap:44px;justify-content:center;flex-wrap:wrap}
+.tbs{text-align:center}
+.tbsn{font-family:'Oswald',sans-serif;font-size:26px;font-weight:700;color:var(--gold);line-height:1}
+.tbsl{font-size:9px;letter-spacing:.2em;text-transform:uppercase;color:var(--fog);margin-top:4px}
+.tbd{width:1px;height:36px;background:rgba(200,151,42,.2)}
+
+/* ══ ABOUT HUNTER (expanded) ══ */
+.about-hunter{background:linear-gradient(160deg,var(--garnet3) 0%,var(--earth) 60%,var(--forest) 100%);border-top:1px solid rgba(200,151,42,.12);padding:96px 0}
+.ah-grid{display:grid;grid-template-columns:420px 1fr;gap:72px;align-items:start}
+.ah-img{position:relative;border:1px solid rgba(200,151,42,.18);padding:10px}
+.ah-img::before{content:'';position:absolute;top:-7px;left:-7px;right:7px;bottom:7px;border:1px solid rgba(200,151,42,.1);pointer-events:none}
+.ah-ph{width:100%;aspect-ratio:3/4;background:linear-gradient(135deg,var(--forest) 0%,var(--pine) 50%,var(--garnet3) 100%);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px}
+.ah-ph svg{width:64px;height:64px;stroke:rgba(200,151,42,.22);fill:none;stroke-width:1}
+.ah-ph span{font-size:9px;letter-spacing:.22em;text-transform:uppercase;color:rgba(200,151,42,.3)}
+.ah-badges{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 0}
+.badge{display:inline-flex;align-items:center;gap:7px;font-size:9px;letter-spacing:.14em;text-transform:uppercase;color:var(--cream);padding:7px 12px;border:1px solid rgba(200,151,42,.2);background:rgba(0,0,0,.18)}
+.badge svg{width:11px;height:11px;stroke:var(--gold);fill:none;stroke-width:2}
+.ah-text h2{font-family:'Oswald',sans-serif;font-size:clamp(34px,3.8vw,52px);font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:var(--white);line-height:.92;margin-bottom:22px}
+.ah-text h2 span{color:var(--gold);display:block}
+.ah-text p{font-family:'Lora',serif;font-size:15px;line-height:1.82;color:var(--offwhite);opacity:.88;margin-bottom:16px}
+.ah-text p strong{color:var(--gold);font-weight:600}
+.ah-highlights{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:20px 0}
+.ahl{display:flex;align-items:flex-start;gap:10px;padding:12px 14px;background:rgba(0,0,0,.2);border-left:2px solid var(--gold)}
+.ahl svg{width:14px;height:14px;stroke:var(--gold);fill:none;stroke-width:2;flex-shrink:0;margin-top:2px}
+.ahl span{font-size:12px;color:var(--cream);line-height:1.4}
+.sig{margin-top:24px;padding-top:20px;border-top:1px solid rgba(200,151,42,.18)}
+.sig-name{font-family:'Playfair Display',serif;font-size:24px;font-style:italic;color:var(--gold)}
+.sig-title{font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:var(--fog);margin-top:4px}
+.sig-social{display:flex;gap:14px;margin-top:12px;flex-wrap:wrap}
+.sig-social a{font-size:9px;letter-spacing:.2em;text-transform:uppercase;color:var(--fog);text-decoration:none;border-bottom:1px solid rgba(200,151,42,.2);padding-bottom:2px;transition:color .2s,border-color .2s}
+.sig-social a:hover{color:var(--gold);border-color:var(--gold)}
+
+/* ══ FIRST RESPONDERS ══ */
+.responders{background:var(--garnet3);border-top:2px solid rgba(200,151,42,.2);padding:96px 0;position:relative;overflow:hidden}
+.responders::before{content:'HONOR · SERVE · PROTECT';position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);font-family:'Oswald',sans-serif;font-size:clamp(40px,8vw,120px);font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:rgba(0,0,0,.12);white-space:nowrap;pointer-events:none;line-height:1}
+.resp-head{text-align:center;margin-bottom:56px;position:relative;z-index:1}
+.resp-head h2{font-family:'Oswald',sans-serif;font-size:clamp(36px,4.5vw,60px);font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:var(--white);line-height:.93}
+.resp-head h2 span{color:var(--gold)}
+.resp-head p{font-family:'Lora',serif;font-style:italic;font-size:16px;color:var(--fog);max-width:680px;margin:16px auto 0;line-height:1.72}
+.patriot-quote{margin:0 auto 48px;max-width:780px;text-align:center;position:relative;z-index:1;padding:32px 40px;border:1px solid rgba(200,151,42,.18);background:rgba(0,0,0,.2)}
+.patriot-quote p{font-family:'Playfair Display',serif;font-style:italic;font-size:clamp(17px,2vw,22px);color:var(--white);line-height:1.65}
+.patriot-quote p strong{color:var(--gold);font-style:normal}
+.resp-orgs{display:grid;grid-template-columns:repeat(5,1fr);gap:2px;position:relative;z-index:1}
+.resp-org{display:flex;flex-direction:column;align-items:center;gap:14px;padding:36px 24px;background:rgba(0,0,0,.25);border:1px solid rgba(200,151,42,.07);text-align:center;transition:background .3s,border-color .3s}
+.resp-org:hover{background:rgba(107,15,26,.3);border-color:rgba(200,151,42,.2)}
+.resp-org-icon{width:72px;height:72px;border-radius:50%;border:2px solid rgba(200,151,42,.25);background:rgba(200,151,42,.07);display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.resp-org-icon svg{width:32px;height:32px;stroke:var(--gold);fill:none;stroke-width:1.3}
+.resp-org-abbr{font-family:'Oswald',sans-serif;font-size:22px;font-weight:700;letter-spacing:.08em;color:var(--gold)}
+.resp-org-name{font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--white);line-height:1.4;text-align:center}
+.resp-org-desc{font-family:'Lora',serif;font-size:12px;font-style:italic;color:var(--fog);line-height:1.5;text-align:center}
+.resp-members{display:grid;grid-template-columns:repeat(3,1fr);gap:2px;margin-top:2px;position:relative;z-index:1}
+.rm{padding:28px 32px;background:rgba(0,0,0,.2);border:1px solid rgba(200,151,42,.06)}
+.rm svg{width:22px;height:22px;stroke:var(--gold);fill:none;stroke-width:1.4;margin-bottom:12px}
+.rm h4{font-family:'Oswald',sans-serif;font-size:15px;font-weight:600;text-transform:uppercase;letter-spacing:.1em;color:var(--white);margin-bottom:8px}
+.rm p{font-family:'Lora',serif;font-size:13px;line-height:1.7;color:var(--fog)}
+
+/* ══ FREE BENEFITS ══ */
+.benefits{background:var(--forest);border-top:1px solid rgba(200,151,42,.1);padding:96px 0}
+.bh{text-align:center;margin-bottom:20px}
+.bh h2{font-family:'Oswald',sans-serif;font-size:clamp(34px,4.5vw,58px);font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:var(--white);line-height:.93}
+.bh h2 span{color:var(--gold)}
+.bsub{font-family:'Lora',serif;font-style:italic;font-size:16px;color:var(--fog);max-width:700px;margin:16px auto 0;line-height:1.72;text-align:center}
+.bcards{display:grid;grid-template-columns:repeat(2,1fr);gap:2px;margin-top:52px}
+.bc{display:flex;gap:22px;padding:36px 32px;background:rgba(0,0,0,.22);border:1px solid rgba(200,151,42,.07);transition:background .3s,border-color .3s}
+.bc:hover{background:rgba(107,15,26,.2);border-color:rgba(200,151,42,.18)}
+.bc.featured{grid-column:span 2;background:rgba(107,15,26,.22);border-color:rgba(200,151,42,.12)}
+.bcnum{font-family:'Oswald',sans-serif;font-size:52px;font-weight:700;color:rgba(200,151,42,.14);line-height:1;flex-shrink:0;width:68px}
+.bctag{font-size:9px;letter-spacing:.28em;text-transform:uppercase;color:var(--gold);margin-bottom:10px;display:block}
+.bc h3{font-family:'Oswald',sans-serif;font-size:20px;font-weight:600;text-transform:uppercase;letter-spacing:.08em;color:var(--white);margin-bottom:10px;line-height:1.1}
+.bc p{font-family:'Lora',serif;font-size:14px;line-height:1.72;color:var(--offwhite);opacity:.82}
+.bc p strong{color:var(--gold);font-style:italic}
+.bnc{margin-top:44px;text-align:center;padding:32px 44px;border:1px solid rgba(200,151,42,.2);background:rgba(200,151,42,.04);position:relative}
+.bnc::before{content:'THE BEST PART';position:absolute;top:-10px;left:50%;transform:translateX(-50%);background:var(--forest);padding:0 14px;font-size:9px;letter-spacing:.3em;text-transform:uppercase;color:var(--gold)}
+.bnc p{font-family:'Playfair Display',serif;font-size:clamp(18px,2.2vw,26px);font-style:italic;color:var(--white);line-height:1.5}
+.bnc p strong{color:var(--gold);font-style:normal}
+.bnc small{display:block;font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--fog);margin-top:12px}
+
+/* ══ PROTECTION ══ */
+.protection{background:var(--bark);border-top:1px solid rgba(200,151,42,.1);padding:96px 0}
+.ph2{text-align:center;margin-bottom:60px}
+.ph2 h2{font-family:'Oswald',sans-serif;font-size:clamp(34px,4.5vw,58px);font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:var(--white);line-height:.93}
+.ph2 h2 span{color:var(--gold)}
+.ph2 p{font-family:'Lora',serif;font-style:italic;font-size:16px;color:var(--fog);max-width:640px;margin:16px auto 0;line-height:1.7}
+.pgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:2px}
+.pc{padding:36px 28px;background:rgba(255,255,255,.025);border:1px solid rgba(200,151,42,.07);transition:background .3s,border-color .3s}
+.pc:hover{background:rgba(107,15,26,.18);border-color:rgba(200,151,42,.18)}
+.pc svg{width:30px;height:30px;stroke:var(--gold);fill:none;stroke-width:1.3;margin-bottom:18px}
+.pc h3{font-family:'Oswald',sans-serif;font-size:17px;font-weight:600;text-transform:uppercase;letter-spacing:.09em;color:var(--white);margin-bottom:10px;line-height:1.1}
+.pc h3 span{color:var(--gold);display:block;font-size:12px;letter-spacing:.12em;margin-bottom:3px}
+.pc p{font-family:'Lora',serif;font-size:13px;line-height:1.72;color:var(--fog)}
+.pc p strong{color:var(--cream);font-weight:600}
+
+/* ELITE FEATURES */
+.elite-features{margin-top:48px}
+.ef-head{text-align:center;margin-bottom:32px}
+.ef-head h3{font-family:'Oswald',sans-serif;font-size:clamp(24px,3vw,36px);font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:var(--white)}
+.ef-head h3 span{color:var(--gold)}
+.ef-head p{font-family:'Lora',serif;font-style:italic;font-size:15px;color:var(--fog);margin-top:10px;max-width:580px;margin-left:auto;margin-right:auto}
+.ef-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:2px}
+.ef{padding:36px 32px;background:rgba(30,51,32,.25);border:1px solid rgba(200,151,42,.1);position:relative}
+.ef-label{position:absolute;top:16px;right:16px;font-size:8px;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);background:rgba(200,151,42,.08);padding:4px 10px;border:1px solid rgba(200,151,42,.15)}
+.ef svg{width:28px;height:28px;stroke:var(--gold);fill:none;stroke-width:1.3;margin-bottom:16px}
+.ef h4{font-family:'Oswald',sans-serif;font-size:18px;font-weight:600;text-transform:uppercase;letter-spacing:.09em;color:var(--white);margin-bottom:10px}
+.ef p{font-family:'Lora',serif;font-size:13px;line-height:1.75;color:var(--fog)}
+.ef p strong{color:var(--cream)}
+.ef .fa{display:flex;flex-direction:column;gap:6px;margin-top:14px}
+.ef .fai{display:flex;align-items:flex-start;gap:8px;font-size:12px;color:var(--offwhite);opacity:.85}
+.ef .fai::before{content:'▸';color:var(--gold);font-size:10px;margin-top:2px;flex-shrink:0}
+
+/* ══ CAREER ══ */
+.career{background:linear-gradient(160deg,var(--garnet3) 0%,var(--earth) 40%,var(--forest) 100%);border-top:1px solid rgba(200,151,42,.1);padding:96px 0}
+.ch{text-align:center;margin-bottom:60px}
+.ch h2{font-family:'Oswald',sans-serif;font-size:clamp(34px,4.5vw,60px);font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:var(--white);line-height:.93}
+.ch h2 span{color:var(--gold)}
+.ch p{font-family:'Lora',serif;font-style:italic;font-size:16px;color:var(--fog);max-width:580px;margin:16px auto 0;line-height:1.7}
+.cpillars{display:grid;grid-template-columns:repeat(3,1fr);gap:2px;margin-bottom:2px}
+.cp{padding:36px 28px;background:rgba(0,0,0,.22);border:1px solid rgba(200,151,42,.07)}
+.cp svg{width:28px;height:28px;stroke:var(--gold);fill:none;stroke-width:1.4;margin-bottom:16px}
+.cp h3{font-family:'Oswald',sans-serif;font-size:17px;font-weight:600;text-transform:uppercase;letter-spacing:.09em;color:var(--white);margin-bottom:8px}
+.cp p{font-family:'Lora',serif;font-size:13px;line-height:1.72;color:var(--fog)}
+.cp p strong{color:var(--cream)}
+.clincome{background:rgba(107,15,26,.3);border:1px solid rgba(200,151,42,.12);padding:44px 48px;display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center;margin-bottom:2px}
+.cil h3{font-family:'Oswald',sans-serif;font-size:clamp(24px,2.8vw,40px);font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:var(--white);line-height:.95;margin-bottom:18px}
+.cil h3 span{color:var(--gold);display:block}
+.cil p{font-family:'Lora',serif;font-size:15px;line-height:1.8;color:var(--offwhite);opacity:.88}
+.cil p strong{color:var(--gold)}
+.irl{display:flex;flex-direction:column;gap:10px}
+.rung{display:flex;align-items:center;gap:16px;padding:14px 18px;border-left:3px solid var(--gold);background:rgba(0,0,0,.2)}
+.rung-role{font-family:'Oswald',sans-serif;font-size:12px;font-weight:500;text-transform:uppercase;letter-spacing:.1em;color:var(--white);min-width:110px}
+.rung-bar{flex:1;height:5px;background:rgba(200,151,42,.1)}
+.rung-fill{height:100%;background:linear-gradient(to right,var(--garnet),var(--gold))}
+.rung-note{font-size:9px;color:var(--fog);letter-spacing:.06em;white-space:nowrap}
+.cperks{display:grid;grid-template-columns:repeat(4,1fr);gap:2px}
+.cperk{padding:24px 20px;text-align:center;background:rgba(255,255,255,.025);border:1px solid rgba(200,151,42,.06)}
+.cperk svg{width:24px;height:24px;stroke:var(--gold);fill:none;stroke-width:1.4;margin-bottom:12px}
+.cperk strong{display:block;font-family:'Oswald',sans-serif;font-size:12px;font-weight:600;text-transform:uppercase;letter-spacing:.1em;color:var(--white);margin-bottom:5px}
+.cperk span{font-size:11px;color:var(--fog);line-height:1.5}
+.lic-box{margin-top:44px;display:flex;align-items:center;gap:28px;padding:32px 36px;background:rgba(200,151,42,.07);border:1px solid rgba(200,151,42,.2);position:relative}
+.lic-box::before{content:'LIMITED OFFER';position:absolute;top:-9px;left:24px;background:var(--garnet);padding:2px 12px;font-size:8px;letter-spacing:.28em;text-transform:uppercase;color:var(--cream)}
+.lic-box .lt h4{font-family:'Oswald',sans-serif;font-size:22px;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:var(--white);margin-bottom:6px}
+.lic-box .lt h4 span{color:var(--gold)}
+.lic-box .lt p{font-family:'Lora',serif;font-size:13px;line-height:1.7;color:var(--fog)}
+
+/* ══ RESIDUAL ══ */
+.residual{background:var(--bark);border-top:1px solid rgba(200,151,42,.1);padding:96px 0}
+.resgrid{display:grid;grid-template-columns:1fr 1fr;gap:68px;align-items:center}
+.resl h2{font-family:'Oswald',sans-serif;font-size:clamp(34px,4vw,54px);font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:var(--white);line-height:.93;margin-bottom:22px}
+.resl h2 span{color:var(--gold);display:block}
+.resl p{font-family:'Lora',serif;font-size:15px;line-height:1.82;color:var(--offwhite);opacity:.87;margin-bottom:18px}
+.resl p strong{color:var(--gold)}
+.rfs{display:flex;flex-direction:column;gap:12px}
+.rf{display:flex;align-items:flex-start;gap:14px;padding:16px 18px;background:rgba(30,51,32,.3);border-left:2px solid var(--gold)}
+.rf svg{width:18px;height:18px;stroke:var(--gold);fill:none;stroke-width:1.5;flex-shrink:0;margin-top:1px}
+.rf div strong{display:block;font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--white);margin-bottom:3px}
+.rf div span{font-size:12px;color:var(--fog);line-height:1.5}
+.cv{border:1px solid rgba(200,151,42,.15);padding:36px;background:rgba(0,0,0,.2);position:relative}
+.cv::before{content:'RESIDUAL INCOME';position:absolute;top:-10px;left:22px;background:var(--bark);padding:0 12px;font-size:9px;letter-spacing:.28em;text-transform:uppercase;color:var(--gold)}
+.cv h4{font-family:'Oswald',sans-serif;font-size:18px;font-weight:600;text-transform:uppercase;letter-spacing:.08em;color:var(--white);margin-bottom:4px}
+.cv .sub{font-family:'Lora',serif;font-style:italic;font-size:12px;color:var(--fog);margin-bottom:24px}
+.brs{display:flex;flex-direction:column;gap:9px}
+.br{display:flex;align-items:center;gap:12px}
+.br-yr{font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:var(--fog);width:38px;flex-shrink:0}
+.br-bg{flex:1;height:26px;background:rgba(255,255,255,.04)}
+.br-fill{height:100%;display:flex;align-items:center;padding-left:8px;font-family:'Oswald',sans-serif;font-size:11px;font-weight:500;color:var(--bark);letter-spacing:.06em}
+.f1{width:20%;background:linear-gradient(to right,var(--garnet),var(--garnet2))}
+.f3{width:42%;background:linear-gradient(to right,var(--garnet2),var(--gold3))}
+.f5{width:64%;background:linear-gradient(to right,var(--gold3),var(--gold))}
+.f10{width:100%;background:linear-gradient(to right,var(--gold),var(--gold2))}
+.vn{margin-top:18px;padding:12px 16px;background:rgba(200,151,42,.07);border-left:2px solid var(--gold)}
+.vn p{font-size:12px;color:var(--cream);line-height:1.6}
+.vn p strong{color:var(--gold)}
+
+/* ══ LEADERSHIP ══ */
+.leadership{background:var(--garnet3);border-top:1px solid rgba(200,151,42,.1);padding:96px 0}
+.lh{text-align:center;margin-bottom:60px}
+.lh h2{font-family:'Oswald',sans-serif;font-size:clamp(34px,4.5vw,58px);font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:var(--white);line-height:.93}
+.lh h2 span{color:var(--gold)}
+.lh p{font-family:'Lora',serif;font-style:italic;font-size:16px;color:var(--fog);max-width:600px;margin:16px auto 0;line-height:1.7}
+
+/* SSPS founders 2x2 */
+.founder-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:2px;margin-bottom:2px}
+.fcard{padding:36px 32px;background:rgba(0,0,0,.22);border:1px solid rgba(200,151,42,.07)}
+.fcard-ph{width:64px;height:64px;background:linear-gradient(135deg,var(--forest),var(--garnet));border:1px solid rgba(200,151,42,.2);display:flex;align-items:center;justify-content:center;margin-bottom:18px;border-radius:0}
+.fcard-ph svg{width:26px;height:26px;stroke:rgba(200,151,42,.45);fill:none;stroke-width:1}
+.fcard h3{font-family:'Oswald',sans-serif;font-size:19px;font-weight:600;text-transform:uppercase;letter-spacing:.1em;color:var(--white);margin-bottom:3px}
+.fcard .ftitle{font-size:9px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);margin-bottom:12px}
+.fcard p{font-family:'Lora',serif;font-size:13px;line-height:1.75;color:var(--fog)}
+.fcard p strong{color:var(--cream)}
+
+/* Supporting leaders 3x2 */
+.support-head{text-align:center;margin:52px 0 32px}
+.support-head h3{font-family:'Oswald',sans-serif;font-size:clamp(22px,2.8vw,34px);font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:var(--white)}
+.support-head h3 span{color:var(--gold)}
+.support-head p{font-family:'Lora',serif;font-style:italic;font-size:14px;color:var(--fog);margin-top:8px}
+.scard-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:2px}
+.scard{padding:28px 24px;background:rgba(255,255,255,.02);border:1px solid rgba(200,151,42,.06);transition:background .3s,border-color .3s}
+.scard:hover{background:rgba(107,15,26,.18);border-color:rgba(200,151,42,.15)}
+.scard-ph{width:52px;height:52px;background:linear-gradient(135deg,var(--forest),var(--garnet3));border:1px solid rgba(200,151,42,.18);display:flex;align-items:center;justify-content:center;margin-bottom:14px}
+.scard-ph svg{width:22px;height:22px;stroke:rgba(200,151,42,.4);fill:none;stroke-width:1.2}
+.scard h4{font-family:'Oswald',sans-serif;font-size:16px;font-weight:600;text-transform:uppercase;letter-spacing:.1em;color:var(--white);margin-bottom:2px}
+.scard .stitle{font-size:8px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);margin-bottom:10px}
+.scard p{font-family:'Lora',serif;font-size:12px;line-height:1.7;color:var(--fog)}
+
+/* Culture bar */
+.cbar{margin-top:52px;padding:40px 44px;background:rgba(30,51,32,.3);border:1px solid rgba(200,151,42,.1);display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center}
+.cbl h3{font-family:'Oswald',sans-serif;font-size:clamp(20px,2.3vw,32px);font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:var(--white);margin-bottom:14px}
+.cbl h3 span{color:var(--gold)}
+.cbl p{font-family:'Lora',serif;font-size:14px;line-height:1.8;color:var(--offwhite);opacity:.87}
+.cvals{display:flex;flex-direction:column;gap:10px}
+.cval{display:flex;align-items:flex-start;gap:12px;padding:12px 16px;background:rgba(0,0,0,.2);border-left:2px solid var(--gold)}
+.cval svg{width:16px;height:16px;stroke:var(--gold);fill:none;stroke-width:1.5;flex-shrink:0;margin-top:1px}
+.cval div strong{display:block;font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--white);margin-bottom:2px}
+.cval div span{font-size:12px;color:var(--fog);line-height:1.4}
+
+/* ══ PHILANTHROPY ══ */
+.philanthropy{background:var(--earth);border-top:1px solid rgba(200,151,42,.1);padding:96px 0}
+.plh{text-align:center;margin-bottom:56px}
+.plh h2{font-family:'Oswald',sans-serif;font-size:clamp(34px,4.5vw,58px);font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:var(--white);line-height:.93}
+.plh h2 span{color:var(--gold)}
+.plh p{font-family:'Lora',serif;font-style:italic;font-size:16px;color:var(--fog);max-width:640px;margin:16px auto 0;line-height:1.7}
+.pgrid2{display:grid;grid-template-columns:repeat(3,1fr);gap:2px;margin-bottom:2px}
+.phil{padding:36px 28px;background:rgba(0,0,0,.2);border:1px solid rgba(200,151,42,.07);transition:background .3s,border-color .3s}
+.phil:hover{background:rgba(30,51,32,.3);border-color:rgba(200,151,42,.18)}
+.phil svg{width:30px;height:30px;stroke:var(--gold);fill:none;stroke-width:1.3;margin-bottom:18px}
+.phil h3{font-family:'Oswald',sans-serif;font-size:17px;font-weight:600;text-transform:uppercase;letter-spacing:.09em;color:var(--white);margin-bottom:10px}
+.phil p{font-family:'Lora',serif;font-size:13px;line-height:1.72;color:var(--fog)}
+.tithe-box{margin-top:44px;padding:40px 48px;background:rgba(30,51,32,.3);border:1px solid rgba(200,151,42,.14);display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center}
+.tb-left h3{font-family:'Oswald',sans-serif;font-size:clamp(20px,2.3vw,30px);font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:var(--white);margin-bottom:14px}
+.tb-left h3 span{color:var(--gold)}
+.tb-left p{font-family:'Lora',serif;font-size:14px;line-height:1.8;color:var(--offwhite);opacity:.87;margin-bottom:14px}
+.tb-scripture{padding:20px 24px;background:rgba(0,0,0,.2);border-left:3px solid var(--gold)}
+.tb-scripture p{font-family:'Playfair Display',serif;font-style:italic;font-size:16px;color:var(--cream);line-height:1.65}
+.tb-scripture cite{display:block;font-family:'DM Sans',sans-serif;font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);margin-top:10px;font-style:normal}
+.tb-right{display:flex;flex-direction:column;gap:12px}
+.tb-stat{display:flex;align-items:flex-start;gap:16px;padding:16px 20px;background:rgba(0,0,0,.2);border-left:2px solid var(--gold)}
+.tb-stat svg{width:18px;height:18px;stroke:var(--gold);fill:none;stroke-width:1.5;flex-shrink:0;margin-top:1px}
+.tb-stat div strong{display:block;font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--white);margin-bottom:3px}
+.tb-stat div span{font-size:12px;color:var(--fog);line-height:1.5}
+
+/* ══ UNION MARQUEE ══ */
+.umarquee{background:rgba(200,151,42,.05);border-top:1px solid rgba(200,151,42,.1);border-bottom:1px solid rgba(200,151,42,.1);padding:18px 0;overflow:hidden}
+.umlbl{text-align:center;font-size:9px;letter-spacing:.3em;text-transform:uppercase;color:var(--fog);margin-bottom:12px}
+.umtrack{overflow:hidden;mask:linear-gradient(to right,transparent,black 8%,black 92%,transparent)}
+.uminner{display:flex;gap:36px;width:max-content;animation:marquee 35s linear infinite}
+.uminner:hover{animation-play-state:paused}
+.ub{display:flex;align-items:center;gap:8px;white-space:nowrap;padding:7px 16px;border:1px solid rgba(200,151,42,.1);font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:var(--fog)}
+.ub::before{content:'';width:5px;height:5px;border-radius:50%;background:var(--gold);opacity:.4;flex-shrink:0}
+@keyframes marquee{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+
+/* ══ MISSION ══ */
+.mission{background:linear-gradient(160deg,var(--forest) 0%,var(--earth) 50%,var(--garnet3) 100%);border-top:1px solid rgba(200,151,42,.1);padding:96px 0}
+.mig{display:grid;grid-template-columns:1fr 1fr;gap:68px;align-items:center}
+.mitext h2{font-family:'Oswald',sans-serif;font-size:clamp(34px,4vw,54px);font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:var(--white);line-height:.93;margin-bottom:22px}
+.mitext h2 span{color:var(--gold);display:block}
+.mitext p{font-family:'Lora',serif;font-size:15px;line-height:1.82;color:var(--offwhite);opacity:.88;margin-bottom:16px}
+.mitext p strong{color:var(--gold)}
+.mvals{display:flex;flex-direction:column;gap:12px;margin-top:8px}
+.mv{display:flex;align-items:flex-start;gap:14px;padding:14px 16px;background:rgba(0,0,0,.18);border-left:2px solid var(--gold)}
+.mv svg{width:16px;height:16px;stroke:var(--gold);fill:none;stroke-width:1.5;flex-shrink:0;margin-top:1px}
+.mv div strong{display:block;font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--white);margin-bottom:2px}
+.mv div span{font-size:12px;color:var(--fog);line-height:1.5}
+.miq{border:1px solid rgba(200,151,42,.14);padding:48px;background:rgba(0,0,0,.22);position:relative}
+.miq::before{content:'"';position:absolute;top:-26px;left:28px;font-family:'Playfair Display',serif;font-size:100px;font-style:italic;color:var(--garnet);line-height:1}
+.miq blockquote{font-family:'Playfair Display',serif;font-style:italic;font-size:clamp(16px,1.7vw,22px);line-height:1.65;color:var(--white);position:relative;z-index:1}
+.miq blockquote strong{color:var(--gold);font-style:normal}
+.miq cite{display:flex;align-items:center;gap:12px;margin-top:22px;font-style:normal;font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold)}
+.miq cite::before{content:'';flex:1;height:1px;background:rgba(200,151,42,.28)}
+.hashtags{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.hashtag{font-size:10px;letter-spacing:.1em;color:rgba(200,151,42,.55);text-decoration:none;transition:color .2s}
+.hashtag:hover{color:var(--gold)}
+
+/* ══ CTA BAND ══ */
+.cta-band{background:var(--garnet);border-top:1px solid rgba(200,151,42,.18);padding:96px 0;text-align:center;position:relative;overflow:hidden}
+.cta-band::before{content:'OPPORTUNITY UNLIMITED';position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);font-family:'Oswald',sans-serif;font-size:clamp(50px,10vw,140px);font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:rgba(0,0,0,.11);white-space:nowrap;pointer-events:none;line-height:1}
+.ctabi{position:relative;z-index:1}
+.cta-band h2{font-family:'Oswald',sans-serif;font-size:clamp(34px,5vw,66px);font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:var(--white);line-height:.93;margin-bottom:12px}
+.cta-band h2 span{color:var(--gold2)}
+.cta-band p{font-family:'Lora',serif;font-style:italic;font-size:17px;color:rgba(242,237,216,.7);max-width:500px;margin:0 auto 40px;line-height:1.65}
+.ctad{display:flex;gap:16px;justify-content:center;flex-wrap:wrap}
+
+/* ══ FOOTER ══ */
+footer{background:var(--bark);border-top:1px solid rgba(200,151,42,.1);padding:68px 64px 36px}
+.fg{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:44px;margin-bottom:44px}
+.fb .logo-main{font-size:19px}
+.fb p{font-family:'Lora',serif;font-size:12px;line-height:1.72;color:var(--fog);margin-top:12px;max-width:240px}
+.fh{display:flex;flex-wrap:wrap;gap:7px;margin-top:14px}
+.fhash{font-size:9px;letter-spacing:.08em;color:rgba(200,151,42,.38)}
+.fcol h5{font-family:'Oswald',sans-serif;font-size:10px;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);margin-bottom:14px;font-weight:600}
+.fcol ul{list-style:none}
+.fcol ul li{margin-bottom:9px}
+.fcol ul li a{font-size:12px;color:var(--fog);text-decoration:none;transition:color .2s}
+.fcol ul li a:hover{color:var(--gold)}
+.fbot{display:flex;align-items:center;justify-content:space-between;padding-top:20px;border-top:1px solid rgba(255,255,255,.04)}
+.fbot p{font-size:9px;color:var(--fog);letter-spacing:.04em}
+.fbot span{font-size:9px;color:rgba(200,151,42,.32);letter-spacing:.1em}
+
+
+/* ══ ROLE CHIPS ══ */
+.role-chip{display:inline-block;font-family:'Oswald',sans-serif;font-size:9px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--bark);background:var(--gold);padding:3px 10px;margin-bottom:6px}
+
+/* ══ MASSIVE UNION SHOWCASE ══ */
+.union-showcase{margin-top:52px;position:relative;z-index:1}
+.us-intro{text-align:center;margin-bottom:36px}
+.us-intro h3{font-family:'Oswald',sans-serif;font-size:clamp(22px,2.8vw,36px);font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:var(--white);line-height:.95}
+.us-intro h3 span{color:var(--gold)}
+.us-intro p{font-family:'Lora',serif;font-style:italic;font-size:15px;color:var(--fog);max-width:700px;margin:12px auto 0;line-height:1.7}
+.us-stat-row{display:flex;justify-content:center;gap:36px;flex-wrap:wrap;margin-bottom:36px}
+.us-stat{text-align:center;padding:20px 28px;background:rgba(0,0,0,.22);border:1px solid rgba(200,151,42,.12)}
+.us-stat-n{font-family:'Oswald',sans-serif;font-size:38px;font-weight:700;color:var(--gold);line-height:1}
+.us-stat-l{font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:var(--fog);margin-top:4px}
+.union-scroll-wrap{position:relative;overflow:hidden;padding:8px 0}
+.union-scroll-wrap::before,.union-scroll-wrap::after{content:'';position:absolute;top:0;bottom:0;width:80px;z-index:2;pointer-events:none}
+.union-scroll-wrap::before{left:0;background:linear-gradient(to right,var(--garnet3),transparent)}
+.union-scroll-wrap::after{right:0;background:linear-gradient(to left,var(--garnet3),transparent)}
+.union-row{display:flex;gap:10px;width:max-content;padding:5px 0}
+.union-row.r1{animation:uScroll1 45s linear infinite}
+.union-row.r2{animation:uScroll2 38s linear infinite}
+.union-row.r3{animation:uScroll3 52s linear infinite}
+.union-row:hover{animation-play-state:paused}
+.utag{display:inline-flex;align-items:center;gap:8px;white-space:nowrap;padding:9px 16px;font-size:10px;letter-spacing:.1em;text-transform:uppercase;border:1px solid rgba(200,151,42,.12);background:rgba(0,0,0,.18);color:var(--fog);transition:all .2s;cursor:default}
+.utag:hover{border-color:rgba(200,151,42,.35);color:var(--cream);background:rgba(107,15,26,.2)}
+.utag.hl{border-color:rgba(200,151,42,.25);color:var(--cream);background:rgba(107,15,26,.15)}
+.utag::before{content:'';width:6px;height:6px;border-radius:50%;background:var(--gold);opacity:.45;flex-shrink:0}
+.utag.hl::before{opacity:.9}
+@keyframes uScroll1{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@keyframes uScroll2{from{transform:translateX(-30%)}to{transform:translateX(-80%)}}
+@keyframes uScroll3{from{transform:translateX(-10%)}to{transform:translateX(-60%)}}
+.us-statement{margin-top:32px;padding:32px 40px;background:rgba(0,0,0,.25);border:1px solid rgba(200,151,42,.15);text-align:center}
+.us-statement p{font-family:'Playfair Display',serif;font-style:italic;font-size:clamp(15px,1.6vw,19px);color:var(--white);line-height:1.65}
+.us-statement p strong{color:var(--gold);font-style:normal}
+
+/* ══ ORG LADDER ══ */
+.org-section{background:var(--earth);border-top:1px solid rgba(200,151,42,.1);padding:96px 0}
+.org-head{text-align:center;margin-bottom:56px}
+.org-head h2{font-family:'Oswald',sans-serif;font-size:clamp(34px,4.5vw,58px);font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:var(--white);line-height:.93}
+.org-head h2 span{color:var(--gold)}
+.org-head p{font-family:'Lora',serif;font-style:italic;font-size:16px;color:var(--fog);max-width:680px;margin:16px auto 0;line-height:1.72}
+.not-mlm{display:grid;grid-template-columns:1fr 1fr;gap:2px;margin-bottom:48px}
+.nm-card{padding:40px 36px;background:rgba(0,0,0,.22);border:1px solid rgba(200,151,42,.08)}
+.nm-card.yes{border-color:rgba(200,151,42,.2);background:rgba(30,51,32,.28)}
+.nm-card.no{border-color:rgba(107,15,26,.4);background:rgba(107,15,26,.18)}
+.nm-tag{display:inline-block;font-family:'Oswald',sans-serif;font-size:9px;letter-spacing:.24em;text-transform:uppercase;padding:4px 12px;margin-bottom:16px;border:1px solid}
+.nm-tag.yes{color:var(--gold);border-color:var(--gold)}
+.nm-tag.no{color:#c04040;border-color:#c04040}
+.nm-card h3{font-family:'Oswald',sans-serif;font-size:20px;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:var(--white);margin-bottom:14px}
+.nm-list{list-style:none;display:flex;flex-direction:column;gap:9px}
+.nm-list li{display:flex;align-items:flex-start;gap:10px;font-family:'Lora',serif;font-size:13px;line-height:1.6;color:var(--offwhite);opacity:.88}
+.nm-list li .check{width:16px;height:16px;flex-shrink:0;margin-top:1px}
+.nm-list li .check.y{stroke:var(--gold)}
+.nm-list li .check.n{stroke:#c04040}
+.org-ladder{margin:48px 0}
+.ol-head{text-align:center;margin-bottom:32px}
+.ol-head h3{font-family:'Oswald',sans-serif;font-size:clamp(22px,2.8vw,34px);font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:var(--white)}
+.ol-head h3 span{color:var(--gold)}
+.ol-head p{font-family:'Lora',serif;font-style:italic;font-size:14px;color:var(--fog);margin-top:8px}
+.ladder{display:flex;flex-direction:column;gap:2px;position:relative}
+.ladder::before{content:'';position:absolute;left:32px;top:0;bottom:0;width:1px;background:linear-gradient(to bottom,var(--gold),rgba(200,151,42,.1));opacity:.4;z-index:0}
+.lrung{display:flex;align-items:center;gap:24px;padding:20px 28px;background:rgba(0,0,0,.2);border:1px solid rgba(200,151,42,.07);position:relative;z-index:1;transition:background .25s,border-color .25s}
+.lrung:hover{background:rgba(107,15,26,.2);border-color:rgba(200,151,42,.18)}
+.lrung.active{background:rgba(107,15,26,.35);border-color:rgba(200,151,42,.3)}
+.lrung-dot{width:18px;height:18px;border-radius:50%;border:2px solid var(--gold);background:var(--bark);flex-shrink:0;position:relative;z-index:2}
+.lrung.active .lrung-dot{background:var(--gold)}
+.lrung-title{font-family:'Oswald',sans-serif;font-size:14px;font-weight:600;text-transform:uppercase;letter-spacing:.12em;color:var(--white);min-width:220px}
+.lrung.active .lrung-title{color:var(--gold)}
+.lrung-abbr{font-family:'Oswald',sans-serif;font-size:11px;font-weight:500;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);background:rgba(200,151,42,.08);padding:3px 10px;border:1px solid rgba(200,151,42,.2);flex-shrink:0}
+.lrung-people{font-size:12px;color:var(--fog);font-style:italic;flex:1;padding-left:12px}
+.lrung-income{font-family:'Oswald',sans-serif;font-size:13px;font-weight:600;color:var(--cream);white-space:nowrap}
+.captive-vs{margin-top:48px;display:grid;grid-template-columns:1fr 1fr;gap:2px}
+.cv-card{padding:40px 36px}
+.cv-card.ours{background:rgba(30,51,32,.3);border:1px solid rgba(200,151,42,.15)}
+.cv-card.them{background:rgba(0,0,0,.2);border:1px solid rgba(255,255,255,.05)}
+.cv-card h3{font-family:'Oswald',sans-serif;font-size:18px;font-weight:700;text-transform:uppercase;letter-spacing:.1em;margin-bottom:16px}
+.cv-card.ours h3{color:var(--gold)}
+.cv-card.them h3{color:var(--fog)}
+.cv-items{display:flex;flex-direction:column;gap:10px}
+.cv-item{display:flex;align-items:flex-start;gap:10px;font-family:'Lora',serif;font-size:13px;line-height:1.6;color:var(--offwhite);opacity:.88}
+.cv-item svg{width:14px;height:14px;flex-shrink:0;margin-top:2px;fill:none;stroke-width:2}
+.cv-item svg.y{stroke:var(--gold)}
+.cv-item svg.n{stroke:#884444}
+
+/* ══ ANIMS ══ */
+@keyframes fadeUp{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:translateY(0)}}
+@keyframes fadeDown{from{opacity:0;transform:translateY(-12px)}to{opacity:1;transform:translateY(0)}}
+@keyframes fadeIn{from{opacity:0}to{opacity:1}}
+
+/* ══ MOBILE ══ */
+@media(max-width:960px){
+  nav{padding:18px 24px}.nav-links{display:none}
+  .si{padding:0 24px}
+  .hero{padding:130px 24px 170px}
+  .trow{flex-direction:column;gap:22px}.ts{width:52px;height:1px;margin:0 auto}
+  .hstrip{grid-template-columns:1fr 1fr}.hsi{padding:13px 16px}
+  .ah-grid,.resgrid,.mig{grid-template-columns:1fr}
+  .ah-grid{gap:32px}
+  .resp-orgs{grid-template-columns:repeat(2,1fr)}
+  .resp-members{grid-template-columns:1fr}
+  .bcards,.ef-grid{grid-template-columns:1fr}.bc.featured{grid-column:span 1}
+  .pgrid,.pgrid2,.founder-grid,.scard-grid,.cpillars{grid-template-columns:1fr 1fr}
+  .clincome,.cbar,.tithe-box,.tb-right{grid-template-columns:1fr}
+  .cperks{grid-template-columns:1fr 1fr}
+  footer{padding:44px 24px 28px}.fg{grid-template-columns:1fr 1fr;gap:28px}
+  .lic-box{flex-direction:column;text-align:center}
+  .not-mlm,.captive-vs{grid-template-columns:1fr}
+  .ladder::before{display:none}
+
+}
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <a href="#" class="logo-wrap">
+    <span class="logo-main">The <em>Hunter</em> Team</span>
+    <span class="logo-sub">Globe Life · American Income Division</span>
+  </a>
+  <ul class="nav-links">
+    <li><a href="#responders">Who We Serve</a></li>
+    <li><a href="#benefits">Free Benefits</a></li>
+    <li><a href="#protection">Coverage</a></li>
+    <li><a href="#career">Careers</a></li>
+    <li><a href="#leadership">Leadership</a></li>
+    <li><a href="#philanthropy">Give Back</a></li>
+  </ul>
+  <a href="#apply" class="nav-btn">Start the Hunt</a>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="glow g1"></div><div class="glow g2"></div><div class="glow g3"></div>
+  <div class="hero-bg"></div>
+  <svg class="treeline" viewBox="0 0 1440 200" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+    <path fill="rgba(30,51,32,0.65)" d="M0,200 L0,170 L30,170 L30,140 L50,140 L50,110 L65,110 L65,80 L80,80 L80,50 L95,50 L95,80 L110,80 L110,55 L125,55 L125,25 L140,25 L140,55 L155,55 L155,35 L170,35 L170,65 L190,65 L190,95 L210,95 L210,70 L230,70 L230,45 L250,45 L250,15 L270,15 L270,45 L290,45 L290,70 L310,70 L310,50 L330,50 L330,80 L350,80 L350,105 L370,105 L370,80 L395,80 L395,55 L415,55 L415,25 L435,25 L435,55 L455,55 L455,35 L475,35 L475,65 L495,65 L495,90 L515,90 L515,65 L535,65 L535,40 L555,40 L555,10 L575,10 L575,40 L595,40 L595,65 L615,65 L615,45 L635,45 L635,75 L655,75 L655,100 L675,100 L675,75 L700,75 L700,50 L720,50 L720,20 L740,20 L740,50 L760,50 L760,75 L780,75 L780,55 L800,55 L800,85 L820,85 L820,110 L840,110 L840,85 L865,85 L865,60 L885,60 L885,30 L905,30 L905,60 L925,60 L925,85 L945,85 L945,60 L965,60 L965,40 L985,40 L985,70 L1005,70 L1005,95 L1025,95 L1025,70 L1050,70 L1050,45 L1070,45 L1070,15 L1090,15 L1090,45 L1110,45 L1110,70 L1130,70 L1130,50 L1150,50 L1150,80 L1170,80 L1170,105 L1190,105 L1190,80 L1215,80 L1215,55 L1235,55 L1235,30 L1255,30 L1255,60 L1275,60 L1275,85 L1295,85 L1295,110 L1315,110 L1315,135 L1335,135 L1335,155 L1360,155 L1440,170 L1440,200 Z"/>
+    <path fill="rgba(18,13,7,0.88)" d="M0,200 L0,188 L200,185 L400,178 L600,182 L800,178 L1000,182 L1200,178 L1440,188 L1440,200 Z"/>
+  </svg>
+  <div class="scope-outer"></div><div class="scope-c1"></div><div class="scope-dot"></div>
+  <div class="hero-content">
+    <div class="hero-pre">Globe Life · American Income Division · #MakeTomorrowBetter</div>
+    <h1 class="hh">The <span class="gold">Hunter</span> Team</h1>
+    <div class="trow">
+      <div class="tp"><div class="ti"><svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75"/></svg></div><span class="tw">Tracking Talent</span><span class="td">Purpose-driven people built for this mission</span></div>
+      <div class="ts"></div>
+      <div class="tp"><div class="ti"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3"/><line x1="12" y1="3" x2="12" y2="6"/><line x1="12" y1="18" x2="12" y2="21"/><line x1="3" y1="12" x2="6" y2="12"/><line x1="18" y1="12" x2="21" y2="12"/></svg></div><span class="tw">Scoping Out Opportunities</span><span class="td">Precision-targeted protection for every family</span></div>
+      <div class="ts"></div>
+      <div class="tp"><div class="ti"><svg viewBox="0 0 24 24"><path d="M12 2L3 7v6c0 5.25 3.75 10.15 9 11.25C17.25 23.15 21 18.25 21 13V7L12 2z"/><path d="M9 12l2 2 4-4" stroke-linecap="round" stroke-linejoin="round"/></svg></div><span class="tw">Valuing Life</span><span class="td">Protecting what matters most — always</span></div>
+    </div>
+    <div class="hctas">
+      <a href="#benefits" class="btn-garnet">Access Your Free Benefits</a>
+      <a href="#career" class="btn-ghost">Build Your Career →</a>
+    </div>
+  </div>
+  <div class="hstrip">
+    <div class="hsi"><div class="hsin">120<sup>+</sup></div><div class="hsil"><strong>Years of Legacy</strong><span>Globe Life since 1900</span></div></div>
+    <div class="hsi"><div class="hsin">16M<sup>+</sup></div><div class="hsil"><strong>Policyholders</strong><span>More than any U.S. insurer</span></div></div>
+    <div class="hsi"><div class="hsin">40K<sup>+</sup></div><div class="hsil"><strong>Union Partners</strong><span>90% of N. America's unions</span></div></div>
+    <div class="hsi"><div class="hsin">A<sup>+</sup></div><div class="hsil"><strong>AM Best Rated</strong><span>Superior financial strength</span></div></div>
+    <div class="hsi"><div class="hsin">$227B</div><div class="hsil"><strong>Coverage In Force</strong><span>NYSE: GL · S&amp;P 500</span></div></div>
+  </div>
+</section>
+
+<!-- TRUST BAND -->
+<div class="trust-band"><div class="tbi">
+  <div class="tbs"><div class="tbsn">S&amp;P 500</div><div class="tbsl">Index Member</div></div><div class="tbd"></div>
+  <div class="tbs"><div class="tbsn">NYSE: GL</div><div class="tbsl">Publicly Traded</div></div><div class="tbd"></div>
+  <div class="tbs"><div class="tbsn">A+</div><div class="tbsl">AM Best Superior Rating</div></div><div class="tbd"></div>
+  <div class="tbs"><div class="tbsn">1951</div><div class="tbsl">AIL Founded</div></div><div class="tbd"></div>
+  <div class="tbs"><div class="tbsn">49</div><div class="tbsl">States Licensed</div></div><div class="tbd"></div>
+  <div class="tbs"><div class="tbsn">60+</div><div class="tbsl">Territories Served</div></div><div class="tbd"></div>
+  <div class="tbs"><div class="tbsn">#1</div><div class="tbsl">Most Policyholders in the U.S.</div></div>
+</div></div>
+
+<!-- ABOUT HUNTER -->
+<section class="about-hunter" id="about">
+  <div class="si">
+    <div class="ah-grid">
+      <div>
+        <div class="ah-img"><div class="ah-ph"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.6-7 8-7s8 3 8 7"/></svg><span>Hunter Pruett · Agency Leader</span></div></div>
+        <div class="ah-badges">
+          <div class="badge"><svg viewBox="0 0 24 24"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>100% Virtual · Remote</div>
+          <div class="badge"><svg viewBox="0 0 24 24"><path d="M12 2L3 7v6c0 5.25 3.75 10.15 9 11.25C17.25 23.15 21 18.25 21 13V7L12 2z"/></svg>Faith-Driven</div>
+          <div class="badge"><svg viewBox="0 0 24 24"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>#OpportunityUnlimited</div>
+          <div class="badge"><svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/></svg>Surace Smith &amp; Partners</div>
+          <div class="badge"><svg viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg>Father · Leader · Advocate</div>
+        </div>
+      </div>
+      <div class="ah-text">
+        <div class="eyebrow">Your Direct Leader</div>
+        <h2>Hunter Pruett — <span>Meet the Person Behind the Team.</span></h2>
+        <p>My name is Hunter Pruett — and before anything else, I am a <strong>father</strong>. Everything I've built, every family I've protected, every agent I've developed, every early morning and late night — it all flows from that single, defining truth. My children are my why. They always have been. They always will be.</p>
+
+        <p>My professional career began not in insurance, but in <strong>customer-facing sales and service leadership</strong> — where I learned early that the most powerful skill in any room isn't a pitch, it's the ability to genuinely listen, build trust, and create value for the person across from you. I carried that philosophy into every role I've held since, and it became the bedrock of everything The Hunter Team stands for.</p>
+
+        <p>When I discovered Globe Life American Income Division and the Surace Smith &amp; Partners organization, something clicked that I hadn't felt before: <strong>a career where your effort, your integrity, and your commitment to other people are the only currency that matters.</strong> No tenure games. No political ladders. Just service — and the results that come from doing it the right way, every time.</p>
+
+        <p>What drew me in wasn't the income potential, though that is real and extraordinary. It was the <em>mission</em>. The chance to sit across from a working family — a teacher, a firefighter, a veteran, a nurse — and show them something they didn't know they qualified for. To close the gap between the protection they deserve and the protection they have. <strong>To leave every single person better than I found them.</strong> That's not a slogan. That's my standard.</p>
+
+        <p>I operate with one unwavering conviction: <strong>make your work your ministry.</strong> Every policy I write is an act of service. Every agent I develop is an investment in someone's future — and in the families their future will protect. I don't lead from behind a desk. I lead from the front, in the trenches, doing the same work I ask of every person on this team.</p>
+
+        <p>My faith shapes everything. The way I show up for clients. The way I develop agents. The way I handle adversity — and there has been adversity. Life has tested me, and it has refined me. I've learned that <strong>character isn't built in the easy moments — it's revealed in the hard ones.</strong> I bring that same tested, faith-driven resilience to every conversation, every presentation, and every person who trusts me with their family's financial future.</p>
+
+        <p>To every family who sits with me: I will never recommend something I wouldn't put on my own children. To every agent who joins this team: I will never ask you to do something I'm not willing to do myself, and I will invest in your growth with the same energy I'd want someone to invest in mine. <strong>That's the Hunter Team standard. That's the only way I know how to lead.</strong></p>
+        <div class="ah-highlights">
+          <div class="ahl"><svg viewBox="0 0 24 24"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg><span>Globe Life American Income Division · Surace Smith &amp; Partners Org</span></div>
+          <div class="ahl"><svg viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/></svg><span>100% Virtual · Work from anywhere in the world</span></div>
+          <div class="ahl"><svg viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg><span>Faith-driven, family-first culture in everything we do</span></div>
+          <div class="ahl"><svg viewBox="0 0 24 24"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg><span>Consultative, zero-pressure approach — always</span></div>
+        </div>
+        <div class="sig">
+          <div class="sig-name">Hunter Pruett</div>
+          <div class="sig-title">Agency Leader · Globe Life American Income Division</div>
+          <div class="sig-social">
+            <a href="https://www.linkedin.com/in/hupru/" target="_blank">LinkedIn ↗</a>
+            <a href="#">Instagram ↗</a>
+            <a href="#apply">Schedule a Call ↗</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FIRST RESPONDERS & THOSE WHO SERVE -->
+<section class="responders" id="responders">
+  <div class="si">
+    <div class="resp-head">
+      <div class="eyebrow center">The Backbone of America</div>
+      <h2>We Serve Those <span>Who Serve Us.</span></h2>
+      <p>From the founding of American Income Life in 1951, the mission has never changed: protect the working families of America — especially those who put their lives on the line so the rest of us can sleep at night. This is not just business. This is a calling.</p>
+    </div>
+    <div class="patriot-quote">
+      <p>"I remain convinced that the American free enterprise system needs the labor movement to guarantee democracy on the job and fairness to workers. <strong>I am proud of the labor movement, and I am proud of my relationship with it.</strong> It's great to do well by doing good."</p>
+    </div>
+    <div class="resp-orgs">
+      <div class="resp-org">
+        <div class="resp-org-icon"><svg viewBox="0 0 24 24"><path d="M12 2L3 7v6c0 5.25 3.75 10.15 9 11.25C17.25 23.15 21 18.25 21 13V7L12 2z"/></svg></div>
+        <div class="resp-org-abbr">VFW</div>
+        <div class="resp-org-name">Veterans of Foreign Wars</div>
+        <div class="resp-org-desc">Protecting those who protected our nation — veterans and their families are at the core of who we serve</div>
+      </div>
+      <div class="resp-org">
+        <div class="resp-org-icon"><svg viewBox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg></div>
+        <div class="resp-org-abbr">IAFF</div>
+        <div class="resp-org-name">International Association of Fire Fighters</div>
+        <div class="resp-org-desc">Firefighters run toward danger. We make sure their families never have to face financial danger alone</div>
+      </div>
+      <div class="resp-org">
+        <div class="resp-org-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/></svg></div>
+        <div class="resp-org-abbr">IUPA</div>
+        <div class="resp-org-name">International Union of Police Associations</div>
+        <div class="resp-org-desc">The officers who keep our communities safe deserve coverage that keeps their families secure — endorsed partner of our Child Safe Kit</div>
+      </div>
+      <div class="resp-org">
+        <div class="resp-org-icon"><svg viewBox="0 0 24 24"><path d="M2 3h6a4 4 0 014 4v14a3 3 0 00-3-3H2z"/><path d="M22 3h-6a4 4 0 00-4 4v14a3 3 0 013-3h7z"/></svg></div>
+        <div class="resp-org-abbr">AFT</div>
+        <div class="resp-org-name">American Federation of Teachers</div>
+        <div class="resp-org-desc">Teachers shape the future. Our Child Safe Kit — co-endorsed by AFT — reflects our shared commitment to every child's safety</div>
+      </div>
+      <div class="resp-org">
+        <div class="resp-org-icon"><svg viewBox="0 0 24 24"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg></div>
+        <div class="resp-org-abbr">NNU</div>
+        <div class="resp-org-name">National Nurses United</div>
+        <div class="resp-org-desc">The nurses who care for our loved ones deserve the same unwavering protection they give to their patients every single day</div>
+      </div>
+    </div>
+    <div class="resp-members">
+      <div class="rm"><svg viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg><h4>Veterans &amp; Their Families</h4><p>Those who served our country in uniform sacrificed everything. Our coverage ensures that sacrifice is never compounded by financial insecurity. We are honored to serve the VFW and veteran community with the same commitment they showed us.</p></div>
+      <div class="rm"><svg viewBox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg><h4>First Responders &amp; Emergency Personnel</h4><p>Police officers, firefighters, paramedics and EMTs face mortal risk as part of their daily routine. The least we can do is make sure their families are covered. Our union-backed benefits programs were built for exactly these members.</p></div>
+      <div class="rm"><svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75"/></svg><h4>Teachers, Nurses &amp; Healthcare Workers</h4><p>The educators who shape our children and the healthcare workers who heal our sick are the quiet heroes of every community. AIL's partnership with the AFT, NNU, and healthcare unions ensures they receive the benefits they've always deserved.</p></div>
+    </div>
+  </div>
+    <!-- MASSIVE UNION SHOWCASE -->
+    <div class="union-showcase">
+      <div class="us-intro">
+        <div class="eyebrow center">The Most Trusted Name in Labor</div>
+        <h3>90% of North America's <span>Unions Trust Us.</span><br/>Over 40,000 Partner Organizations — and Counting.</h3>
+        <p>When the labor movement — the backbone of this nation — entrusts a company with protecting its members, that is not a marketing claim. That is a <strong>seven-decade track record of showing up, paying out, and never wavering.</strong> No other insurance company in America has earned this level of organized labor's trust.</p>
+      </div>
+      <div class="us-stat-row">
+        <div class="us-stat"><div class="us-stat-n">40,000<sup style="font-size:.45em">+</sup></div><div class="us-stat-l">Partner Organizations</div></div>
+        <div class="us-stat"><div class="us-stat-n">90%</div><div class="us-stat-l">of N. America's Unions</div></div>
+        <div class="us-stat"><div class="us-stat-n">1951</div><div class="us-stat-l">Built on Labor From Day One</div></div>
+        <div class="us-stat"><div class="us-stat-n">16M<sup style="font-size:.45em">+</sup></div><div class="us-stat-l">Working Family Policyholders</div></div>
+      </div>
+
+      <!-- SCROLL ROW 1 — Major national unions -->
+      <div class="union-scroll-wrap">
+        <div class="union-row r1">
+          <span class="utag hl">Teamsters (IBT)</span><span class="utag hl">AFL-CIO</span><span class="utag hl">IBEW — Electrical Workers</span><span class="utag hl">United Steelworkers (USW)</span><span class="utag hl">UFCW — Food &amp; Commercial Workers</span><span class="utag hl">IUPA — Police Associations</span><span class="utag hl">IAFF — Fire Fighters</span><span class="utag hl">AFT — Teachers</span><span class="utag hl">National Nurses United (NNU)</span><span class="utag hl">VFW — Veterans of Foreign Wars</span><span class="utag hl">Machinists &amp; Aerospace (IAM)</span><span class="utag hl">Screen Actors Guild (SAG-AFTRA)</span><span class="utag hl">NATCA — Air Traffic Controllers</span><span class="utag hl">Boilermakers (IBB)</span><span class="utag hl">AFSCME — State &amp; Municipal</span>
+          <span class="utag hl">Teamsters (IBT)</span><span class="utag hl">AFL-CIO</span><span class="utag hl">IBEW — Electrical Workers</span><span class="utag hl">United Steelworkers (USW)</span><span class="utag hl">UFCW — Food &amp; Commercial Workers</span><span class="utag hl">IUPA — Police Associations</span><span class="utag hl">IAFF — Fire Fighters</span><span class="utag hl">AFT — Teachers</span><span class="utag hl">National Nurses United (NNU)</span><span class="utag hl">VFW — Veterans of Foreign Wars</span><span class="utag hl">Machinists &amp; Aerospace (IAM)</span><span class="utag hl">Screen Actors Guild (SAG-AFTRA)</span><span class="utag hl">NATCA — Air Traffic Controllers</span><span class="utag hl">Boilermakers (IBB)</span><span class="utag hl">AFSCME — State &amp; Municipal</span>
+        </div>
+      </div>
+      <!-- SCROLL ROW 2 — Trade, transport, healthcare -->
+      <div class="union-scroll-wrap" style="margin-top:8px">
+        <div class="union-row r2">
+          <span class="utag">Transport Workers (TWU)</span><span class="utag">Postal Mail Handlers (NPMHU)</span><span class="utag">Longshoremen (ILA)</span><span class="utag">United Mine Workers (UMWA)</span><span class="utag">Farm Workers (UFW)</span><span class="utag">Flight Attendants (AFA)</span><span class="utag">NFL Players Association</span><span class="utag">Plumbers &amp; Pipefitters (UA)</span><span class="utag">Carpenters (UBC)</span><span class="utag">Painters &amp; Allied Trades (IUPAT)</span><span class="utag">Laborers International (LiUNA)</span><span class="utag">Seafarers (SIU)</span><span class="utag">APWU — Postal Workers</span><span class="utag">Service Employees (SEIU)</span><span class="utag">Operating Engineers (IUOE)</span><span class="utag">American Postal Workers</span><span class="utag">Ironworkers (BSOIW)</span><span class="utag">Roofers &amp; Waterproofers</span>
+          <span class="utag">Transport Workers (TWU)</span><span class="utag">Postal Mail Handlers (NPMHU)</span><span class="utag">Longshoremen (ILA)</span><span class="utag">United Mine Workers (UMWA)</span><span class="utag">Farm Workers (UFW)</span><span class="utag">Flight Attendants (AFA)</span><span class="utag">NFL Players Association</span><span class="utag">Plumbers &amp; Pipefitters (UA)</span><span class="utag">Carpenters (UBC)</span><span class="utag">Painters &amp; Allied Trades (IUPAT)</span><span class="utag">Laborers International (LiUNA)</span><span class="utag">Seafarers (SIU)</span><span class="utag">APWU — Postal Workers</span><span class="utag">Service Employees (SEIU)</span><span class="utag">Operating Engineers (IUOE)</span><span class="utag">American Postal Workers</span><span class="utag">Ironworkers (BSOIW)</span><span class="utag">Roofers &amp; Waterproofers</span>
+        </div>
+      </div>
+      <!-- SCROLL ROW 3 — Associations, credit unions, more -->
+      <div class="union-scroll-wrap" style="margin-top:8px">
+        <div class="union-row r3">
+          <span class="utag">Credit Union Associations</span><span class="utag">Sheet Metal Workers (SMART)</span><span class="utag">Communication Workers (CWA)</span><span class="utag">American Federation of Government Employees</span><span class="utag">National Rural Letter Carriers</span><span class="utag">Letter Carriers (NALC)</span><span class="utag">Office &amp; Professional Employees (OPEIU)</span><span class="utag">Retail, Wholesale &amp; Dept. Store Union</span><span class="utag">Newspaper Guild (TNG)</span><span class="utag">American Train Dispatchers (ATDA)</span><span class="utag">Brotherhood of Railroad Signalmen</span><span class="utag">Glass, Molders, Rubber &amp; Plastics</span><span class="utag">National Education Association</span><span class="utag">Theatrical Stage Employees (IATSE)</span><span class="utag">Federal Law Enforcement Officers Assoc.</span><span class="utag">Marine Engineers (MEBA)</span><span class="utag">Professional Firefighters Associations</span><span class="utag">State Trooper Organizations</span>
+          <span class="utag">Credit Union Associations</span><span class="utag">Sheet Metal Workers (SMART)</span><span class="utag">Communication Workers (CWA)</span><span class="utag">American Federation of Government Employees</span><span class="utag">National Rural Letter Carriers</span><span class="utag">Letter Carriers (NALC)</span><span class="utag">Office &amp; Professional Employees (OPEIU)</span><span class="utag">Retail, Wholesale &amp; Dept. Store Union</span><span class="utag">Newspaper Guild (TNG)</span><span class="utag">American Train Dispatchers (ATDA)</span><span class="utag">Brotherhood of Railroad Signalmen</span><span class="utag">Glass, Molders, Rubber &amp; Plastics</span><span class="utag">National Education Association</span><span class="utag">Theatrical Stage Employees (IATSE)</span><span class="utag">Federal Law Enforcement Officers Assoc.</span><span class="utag">Marine Engineers (MEBA)</span><span class="utag">Professional Firefighters Associations</span><span class="utag">State Trooper Organizations</span>
+        </div>
+      </div>
+
+      <div class="us-statement">
+        <p>When the Teamsters, the AFL-CIO, the VFW, the IAFF, the IUPA, and the AFT all say <strong>"this is the company we trust to protect our members" —</strong> that is not coincidence. That is <strong>75 years of integrity, paid claims, and relentless commitment to the working families who make this country run.</strong> We carry that trust into every conversation we have.</p>
+      </div>
+    </div>
+
+</section>
+
+<!-- FREE BENEFITS -->
+<section class="benefits" id="benefits">
+  <div class="si">
+    <div class="bh">
+      <div class="eyebrow center">Exclusive Sponsored Benefits Program</div>
+      <h2>Your Family Already <span>Qualifies.</span><br/>No Cost. No Catch.</h2>
+      <p class="bsub">Historically reserved for dues-paying members of elite labor unions, first responder organizations, and veteran associations — this benefits program has been extended to qualifying families through our 40,000+ trusted organizational partnerships. It's already been taken care of. All you need to do is claim it.</p>
+    </div>
+    <div class="bcards">
+      <div class="bc"><div class="bcnum">01</div><div><span class="bctag">Accidental Death &amp; Dismemberment</span><h3>$2,000 AD&amp;D Certificate — Every Household Member</h3><p>Every person under your roof receives a <strong>$2,000 Accidental Death &amp; Dismemberment Certificate</strong> at absolutely zero cost. Real money for real families — with <strong>over $8 million paid out to families last year alone.</strong></p></div></div>
+      <div class="bc"><div class="bcnum">02</div><div><span class="bctag">Medical Savings · Avg. $1,000/Year</span><h3>Medical Discount Card — Normally $400/Year in Retail</h3><p>Our members reduce <strong>out-of-pocket medical expenses by an average of $1,000 per year</strong> right at the point of purchase. This card retails for $400 annually. <strong>Yours today, at no cost.</strong></p></div></div>
+      <div class="bc featured"><div class="bcnum">03</div><div><span class="bctag">Child Safety · Endorsed by IUPA &amp; American Federation of Teachers</span><h3>Child Safe Kit — Because Every Second Counts</h3><p>Endorsed by the <strong>International Union of Police Associations</strong> and the <strong>American Federation of Teachers</strong> — this kit puts critical child identification information exactly where it needs to be to dramatically enhance Amber Alert response times. This is one of our most important community outreach programs. We're proud to extend it to every child you know worth protecting. <strong>At no cost.</strong></p></div></div>
+      <div class="bc"><div class="bcnum">04</div><div><span class="bctag">Estate Planning · $250–$1,000 Value</span><h3>Free Will &amp; Living Testament Kit</h3><p>A comprehensive Will and Living Testament — the same document package that typically costs <strong>$250 to $1,000 through an attorney</strong> — is yours at zero cost. <strong>Proper legacy planning is not a luxury. It is a right.</strong></p></div></div>
+    </div>
+    <div class="bnc">
+      <p>These four benefits are <strong>already paid for</strong> — through the trust our organization has built with 40,000+ labor unions, first responder groups, and veteran associations across North America. There is no obligation, no credit card, and no hidden agenda. Schedule a free virtual meeting to claim yours.</p>
+      <small>Takes less than 20 minutes · 100% virtual · Zero pressure</small>
+    </div>
+    <div style="text-align:center;margin-top:32px"><a href="#apply" class="btn-gold">Schedule My Free Virtual Meeting</a></div>
+  </div>
+</section>
+
+<!-- UNION MARQUEE -->
+<div class="umarquee">
+  <div class="umlbl">Proud partners with 40,000+ unions, associations &amp; organizations across North America</div>
+  <div class="umtrack"><div class="uminner">
+    <div class="ub">Teamsters</div><div class="ub">VFW</div><div class="ub">AFL-CIO</div><div class="ub">IBEW</div><div class="ub">United Steelworkers</div><div class="ub">Screen Actors Guild</div><div class="ub">UFCW</div><div class="ub">National Nurses United</div><div class="ub">NFL Players Assoc.</div><div class="ub">NATCA Air Traffic Controllers</div><div class="ub">Machinists &amp; Aerospace</div><div class="ub">Boilermakers</div><div class="ub">Mine Workers</div><div class="ub">Transport Workers</div><div class="ub">Postal Mail Handlers</div><div class="ub">IUPA Police</div><div class="ub">IAFF Firefighters</div><div class="ub">AFT Teachers</div><div class="ub">Flight Attendants</div><div class="ub">Farm Workers</div><div class="ub">AFSCME</div><div class="ub">Longshoremen</div><div class="ub">Seafarers</div>
+    <div class="ub">Teamsters</div><div class="ub">VFW</div><div class="ub">AFL-CIO</div><div class="ub">IBEW</div><div class="ub">United Steelworkers</div><div class="ub">Screen Actors Guild</div><div class="ub">UFCW</div><div class="ub">National Nurses United</div><div class="ub">NFL Players Assoc.</div><div class="ub">NATCA Air Traffic Controllers</div><div class="ub">Machinists &amp; Aerospace</div><div class="ub">Boilermakers</div><div class="ub">Mine Workers</div><div class="ub">Transport Workers</div><div class="ub">Postal Mail Handlers</div><div class="ub">IUPA Police</div><div class="ub">IAFF Firefighters</div><div class="ub">AFT Teachers</div><div class="ub">Flight Attendants</div><div class="ub">Farm Workers</div><div class="ub">AFSCME</div><div class="ub">Longshoremen</div><div class="ub">Seafarers</div>
+  </div></div>
+</div>
+
+<!-- PROTECTION -->
+<section class="protection" id="protection">
+  <div class="si">
+    <div class="ph2">
+      <div class="eyebrow center">Elite Coverage · Direct to Families</div>
+      <h2>Union-Backed Protection. <span>Built for Everyone.</span></h2>
+      <p>The same elite-tier coverage historically reserved for dues-paying union members — made available directly to working families everywhere. Consultative. Relationship-first. No pressure. A trusted resource for proper legacy planning.</p>
+    </div>
+    <div class="pgrid">
+      <div class="pc"><svg viewBox="0 0 24 24"><path d="M12 2L3 7v6c0 5.25 3.75 10.15 9 11.25C17.25 23.15 21 18.25 21 13V7L12 2z"/></svg><h3><span>Whole Life</span>Guaranteed Immediate Pay Coverage</h3><p>Our flagship product — recognized worldwide through our <strong>Freedom of Choice Certificate</strong>. Lock in eligibility while you're healthy. Cash value builds over time. Coverage never lapses. Guaranteed immediate payout when your family needs it most.</p></div>
+      <div class="pc"><svg viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/></svg><h3><span>Income &amp; Mortgage</span>Protection Plans</h3><p>If you're gone tomorrow, will your family keep the house? Our Income and Mortgage Protection ensures the answer is always <strong>yes</strong> — replacing lost income and covering your mortgage so your family never has to choose between grieving and surviving.</p></div>
+      <div class="pc"><svg viewBox="0 0 24 24"><path d="M13 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V9z"/><polyline points="13 2 13 9 20 9"/></svg><h3><span>Accidental</span>Get-Hurt-Get-Paid Coverage</h3><p>When life's unpredictable moments happen — injuries, hospital visits, accidents — <strong>a check goes to your family, not a bill from your insurer.</strong> Fast, simple, and designed for real life.</p></div>
+      <div class="pc"><svg viewBox="0 0 24 24"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg><h3><span>Cancer Coverage</span>Tax-Free Benefit Bank</h3><p>Cancer touches <strong>1 in 2 Americans</strong> and is the nation's #1 cause of personal bankruptcy. Our cancer coverage includes a <strong>tax-free benefit bank</strong> — ensuring finances are never the reason a family couldn't fight back. <em>Not on our watch.</em></p></div>
+      <div class="pc"><svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/></svg><h3><span>Child Coverage</span>More Affordable Than Gerber</h3><p>Lock in your child's lifelong insurability today. More affordable than Gerber Life, our child plans <strong>build cash value over time</strong> — creating a lasting legacy and ensuring they're never denied coverage because of future health changes.</p></div>
+      <div class="pc"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/></svg><h3><span>Work Sponsored Plans</span>Don't Let Your Job Define Your Coverage</h3><p>Employer-sponsored benefits <strong>disappear the moment you leave your job</strong> — and most people don't discover that gap until it's too late. We identify and close that gap early, ensuring your family is protected independently of where you work.</p></div>
+    </div>
+
+    <!-- ELITE POLICY FEATURES -->
+    <div class="elite-features">
+      <div class="ef-head">
+        <div class="eyebrow center">Not Available in Most Retail Settings</div>
+        <h3>Elite Policy Features <span>You Won't Find Elsewhere.</span></h3>
+        <p>Our coverage includes four powerful built-in features rarely offered outside of union-negotiated group plans — each one designed to protect your family's financial security when it matters most.</p>
+      </div>
+      <div class="ef-grid">
+        <div class="ef">
+          <span class="ef-label">Exclusive Rider</span>
+          <svg viewBox="0 0 24 24"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 000 7h5a3.5 3.5 0 010 7H6"/></svg>
+          <h4>Automatic Loan Provision</h4>
+          <p>Most policyholders don't know this feature exists until they need it most. The Automatic Loan Provision ensures your policy <strong>never lapses due to a missed premium payment</strong> — as long as there is sufficient cash value in the policy, the loan provision automatically borrows against that value to keep coverage in force.</p>
+          <div class="fa">
+            <div class="fai">Protects your policy during financial hardship without requiring any action</div>
+            <div class="fai">No credit check, no application, no phone call required</div>
+            <div class="fai">Preserves coverage for your family during life's most difficult moments</div>
+          </div>
+        </div>
+        <div class="ef">
+          <span class="ef-label">Exclusive Rider</span>
+          <svg viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg>
+          <h4>Terminal Illness Rider</h4>
+          <p>If you are diagnosed with a terminal illness, this rider allows you to <strong>access a significant portion of your death benefit while you are still living</strong> — so you can focus on spending time with family, not worrying about hospital bills and financial obligations.</p>
+          <div class="fa">
+            <div class="fai">Accelerated access to your own benefit during a terminal diagnosis</div>
+            <div class="fai">Reduces financial stress during the most painful chapter of a family's life</div>
+            <div class="fai">Allows you to create legacy and closure on your own terms</div>
+          </div>
+        </div>
+        <div class="ef">
+          <span class="ef-label">Exclusive Rider</span>
+          <svg viewBox="0 0 24 24"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+          <h4>Guaranteed Insurability Option</h4>
+          <p>Life changes. Your family grows. Your income increases. The Guaranteed Insurability Option allows you to <strong>purchase additional coverage at future milestones — marriage, new child, home purchase — without any new medical underwriting.</strong> Once you're in, you stay in — regardless of what happens to your health.</p>
+          <div class="fa">
+            <div class="fai">Add coverage as your life and family grow without re-qualifying medically</div>
+            <div class="fai">Locks in your insurability regardless of future diagnoses or health changes</div>
+            <div class="fai">One of the most valuable features for young, healthy families starting out</div>
+          </div>
+        </div>
+        <div class="ef">
+          <span class="ef-label">Exclusive Rider</span>
+          <svg viewBox="0 0 24 24"><path d="M12 2L3 7v6c0 5.25 3.75 10.15 9 11.25C17.25 23.15 21 18.25 21 13V7L12 2z"/><path d="M9 12l2 2 4-4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <h4>Waiver of Premium</h4>
+          <p>If you become totally disabled and are unable to work, the Waiver of Premium rider <strong>keeps your coverage in full force without requiring premium payments</strong> for the duration of your disability. Your protection doesn't stop just because life does.</p>
+          <div class="fa">
+            <div class="fai">Premiums waived in full during periods of total disability</div>
+            <div class="fai">Coverage continues without interruption or lapse</div>
+            <div class="fai">Protects your family's financial plan when your ability to pay is affected</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CAREER -->
+<section class="career" id="career">
+  <div class="si">
+    <div class="ch">
+      <div class="eyebrow center">#OpportunityUnlimited · #GlobeLifeStyle</div>
+      <h2>Escape the Ceiling. <span>Build Your Territory.</span></h2>
+      <p>If tenure determines your promotion and your paycheck doesn't match your potential — The Hunter Team is where that ends. 100% virtual. No cold calling. And a career where your results write your story.</p>
+    </div>
+    <div class="cpillars">
+      <div class="cp"><svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75"/></svg><h3>Free Warm Leads</h3><p>No cold calling. No prospecting. <strong>We provide warm leads from our union and association partners</strong> — families who've already requested information. You show up, serve them, and grow.</p></div>
+      <div class="cp"><svg viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg><h3>100% Virtual Freedom</h3><p>Your kitchen table. A coffee shop. A beach. <strong>Work from anywhere with WiFi.</strong> Schedule your life on your terms — not around a commute or a boss's calendar.</p></div>
+      <div class="cp"><svg viewBox="0 0 24 24"><path d="M12 2L3 7v6c0 5.25 3.75 10.15 9 11.25C17.25 23.15 21 18.25 21 13V7L12 2z"/></svg><h3>Make Work Your Ministry</h3><p>Every family you protect is a legacy secured. <strong>This isn't just a career — it's a calling.</strong> You'll end every day knowing you left someone's life better than you found it.</p></div>
+      <div class="cp"><svg viewBox="0 0 24 24"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg><h3>Result-Driven Promotion</h3><p>No waiting rooms. No performance review cycles. <strong>Hit your targets — get promoted.</strong> The career track is transparent, merit-based, and entirely in your control.</p></div>
+      <div class="cp"><svg viewBox="0 0 24 24"><path d="M2 3h6a4 4 0 014 4v14a3 3 0 00-3-3H2z"/><path d="M22 3h-6a4 4 0 00-4 4v14a3 3 0 013-3h7z"/></svg><h3>World-Class Training</h3><p>Proven scripts, live coaching, online modules, and direct mentorship from leaders who've built from agent to agency owner. <strong>You'll always know your next move.</strong></p></div>
+      <div class="cp"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89L17 22l-5-3-5 3 1.523-9.11"/></svg><h3>World's Greatest Incentives</h3><p><strong>Paid international trips, national recognition programs, performance bonuses</strong> at every level. The #GlobeLifeStyle isn't a hashtag — it's a lifestyle people actually earn.</p></div>
+    </div>
+    <div class="clincome">
+      <div class="cil">
+        <h3>Your Income Has<br/><span>No Ceiling Here.</span></h3>
+        <p>Globe Life American Income Division runs one of the most lucrative independent contractor compensation structures in the entire insurance industry. Agents have earned <strong>$60,000+ in their first 90 days.</strong> As your agency grows and your renewals compound, income that once required daily production begins arriving on its own. That's not a promise — it's the structure of a 70-year-old business built to reward performance.</p>
+        <p style="margin-top:14px">From new agent to agency owner — <strong>every rung of this career track is available to you</strong>, based entirely on what you produce and who you develop.</p>
+        <div style="margin-top:24px"><a href="#apply" class="btn-garnet" style="margin-right:12px">Apply to Join</a></div>
+      </div>
+      <div class="irl">
+        <div class="rung"><span class="rung-role">Agent</span><div class="rung-bar"><div class="rung-fill" style="width:20%"></div></div><span class="rung-note">Year 1 foundation</span></div>
+        <div class="rung"><span class="rung-role">Sup. Agent</span><div class="rung-bar"><div class="rung-fill" style="width:40%"></div></div><span class="rung-note">Team + overrides</span></div>
+        <div class="rung"><span class="rung-role">Gen. Agent</span><div class="rung-bar"><div class="rung-fill" style="width:62%"></div></div><span class="rung-note">Renewals scaling</span></div>
+        <div class="rung"><span class="rung-role">MGA / SGA</span><div class="rung-bar"><div class="rung-fill" style="width:100%"></div></div><span class="rung-note">$500K–$3.5M+ potential</span></div>
+      </div>
+    </div>
+    <div class="cperks">
+      <div class="cperk"><svg viewBox="0 0 24 24"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg><strong>Licensing Support</strong><span>Walk-through from day one — we're with you every step of the licensing process</span></div>
+      <div class="cperk"><svg viewBox="0 0 24 24"><path d="M12 2L3 7v6c0 5.25 3.75 10.15 9 11.25C17.25 23.15 21 18.25 21 13V7L12 2z"/></svg><strong>Elite Mentorship</strong><span>Direct access to leaders who've built 7-figure agencies from a single warm lead</span></div>
+      <div class="cperk"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 010 20M12 2a15.3 15.3 0 000 20"/></svg><strong>Global Recognition</strong><span>National conventions, international incentive trips, and an annual awards program</span></div>
+      <div class="cperk"><svg viewBox="0 0 24 24"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 000 7h5a3.5 3.5 0 010 7H6"/></svg><strong>Residual Income</strong><span>Build income that pays you long after the work is done — compounding every month</span></div>
+    </div>
+    <div class="lic-box">
+      <div class="lt"><h4>Claim Your <span>$150 Discount</span> on Your State License</h4><p>We remove every barrier between driven people and this opportunity. Qualified applicants can claim $150 off obtaining their state insurance license — one of the most meaningful first investments we make in the people who join this team.</p></div>
+      <div><a href="#apply" class="btn-gold">Claim My Discount</a></div>
+    </div>
+  </div>
+</section>
+
+<!-- ORG STRUCTURE -->
+<section class="org-section" id="structure">
+  <div class="si">
+    <div class="org-head">
+      <div class="eyebrow center">How High Are You Willing to Climb?</div>
+      <h2>This Is Not an MLM. <span>This Is a Career.</span></h2>
+      <p>Let's address it directly — because it deserves to be addressed directly. What we do is not a pyramid scheme, a multi-level marketing company, or a "sign-up-and-recruit" operation. It is a <strong>merit-based, performance-driven career track</strong> inside one of the largest and most respected insurance organizations in North America. Your success is never capped by the number of people above you — and we will never ask you to invest a single dollar to join.</p>
+    </div>
+
+    <!-- NOT MLM vs WHAT WE ARE -->
+    <div class="not-mlm">
+      <div class="nm-card no">
+        <div class="nm-tag no">What We Are NOT</div>
+        <h3>Not a Pyramid Scheme</h3>
+        <ul class="nm-list">
+          <li><svg class="check n" viewBox="0 0 24 24"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>Zero financial investment required — we only ask that you invest in your own personal growth</li>
+          <li><svg class="check n" viewBox="0 0 24 24"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>You are not required to recruit to earn — production alone is a full career</li>
+          <li><svg class="check n" viewBox="0 0 24 24"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>Your income does not depend on others failing or paying in</li>
+          <li><svg class="check n" viewBox="0 0 24 24"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>No saturation ceiling — new territories, new markets, always expanding</li>
+          <li><svg class="check n" viewBox="0 0 24 24"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>No product inventory to hold, no personal sales quotas to "move units"</li>
+          <li><svg class="check n" viewBox="0 0 24 24"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>No one above you profits from your failure — our leaders earn more by developing winners</li>
+        </ul>
+      </div>
+      <div class="nm-card yes">
+        <div class="nm-tag yes">What We Actually Are</div>
+        <h3>A Merit-Based Career System</h3>
+        <ul class="nm-list">
+          <li><svg class="check y" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>State-licensed insurance professionals — real credentials, real career</li>
+          <li><svg class="check y" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>Every rung of the career ladder is open to you — based purely on results</li>
+          <li><svg class="check y" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>Leaders earn more when the agents they develop win — everyone is equally incentivized</li>
+          <li><svg class="check y" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>Free warm leads provided — no cold calling, no prospecting costs</li>
+          <li><svg class="check y" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>We invest in you — $150 license discount, full training, daily coaching — your only investment is committing to your own growth</li>
+          <li><svg class="check y" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>Backed by a NYSE-listed, S&amp;P 500 company with $29B in total assets — not a startup, not a side hustle</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- CAREER LADDER -->
+    <div class="org-ladder">
+      <div class="ol-head">
+        <h3>The Career Track — <span>Every Rung Is Yours to Climb</span></h3>
+        <p>Transparent. Merit-based. No ceiling. This is the full leadership structure — and The Hunter Team has people at every level ready to develop you toward the next one.</p>
+      </div>
+      <div class="ladder">
+        <div class="lrung"><div class="lrung-dot"></div><div class="lrung-title">Founding Partners</div><div class="lrung-abbr">SSPS</div><div class="lrung-people">Jim Surace · Marcus Smith</div><div class="lrung-income">Org Founders</div></div>
+        <div class="lrung"><div class="lrung-dot"></div><div class="lrung-title">Supervising General Agent</div><div class="lrung-abbr">SGA</div><div class="lrung-people">Matt Parks · Marc Salvaggi · Dan Hartwig · Mike Paragiou</div><div class="lrung-income">Partner Level</div></div>
+        <div class="lrung"><div class="lrung-dot"></div><div class="lrung-title">Regional General Agent</div><div class="lrung-abbr">RGA</div><div class="lrung-people">Arturo Romero · Connor O'Donnell</div><div class="lrung-income">Regional Leadership</div></div>
+        <div class="lrung"><div class="lrung-dot"></div><div class="lrung-title">Managing General Agent</div><div class="lrung-abbr">MGA</div><div class="lrung-people">Rodrigo Gomez</div><div class="lrung-income">Agency Manager</div></div>
+        <div class="lrung"><div class="lrung-dot"></div><div class="lrung-title">General Agent</div><div class="lrung-abbr">GA</div><div class="lrung-people">Brian Bowers</div><div class="lrung-income">Field Leader</div></div>
+        <div class="lrung" style="background:rgba(30,51,32,.2);border-color:rgba(200,151,42,.15)"><div class="lrung-dot"></div><div class="lrung-title">Supervising Agent</div><div class="lrung-abbr">SA</div><div class="lrung-people">Hunter Pruett — <em>Your direct support system, coach &amp; accountability partner</em></div><div class="lrung-income">Your Day-1 Guide</div></div>
+        <div class="lrung active" style="background:rgba(107,15,26,.35);border-color:rgba(200,151,42,.35)"><div class="lrung-dot" style="background:var(--gold)"></div><div class="lrung-title" style="color:var(--gold)">Licensed Agent</div><div class="lrung-abbr">START</div><div class="lrung-people" style="color:var(--cream);font-weight:500">→ <strong>Your life-changing journey begins right here.</strong> Every leader above started exactly where you are standing now.</div><div class="lrung-income" style="color:var(--gold2)">Day One ↑</div></div>
+      </div>
+    </div>
+
+    <!-- CAPTIVE VS INDEPENDENT -->
+    <div class="captive-vs">
+      <div class="cv-card ours">
+        <h3>The Hunter Team · SSPS · Globe Life</h3>
+        <div class="cv-items">
+          <div class="cv-item"><svg class="y" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>Full organizational infrastructure — staffing, systems, leadership support from day one</div>
+          <div class="cv-item"><svg class="y" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>Cutting-edge technology, CRM, virtual meeting tools &amp; training platforms — provided</div>
+          <div class="cv-item"><svg class="y" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>Warm leads from 40,000+ union &amp; association partners — free, no prospecting costs</div>
+          <div class="cv-item"><svg class="y" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>Proven scripts, daily coaching, live webinars, and leadership development programs</div>
+          <div class="cv-item"><svg class="y" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>Industry-leading policy features (Guaranteed Insurability, Waiver of Premium, etc.) maximizing retention and long-term residual income stability</div>
+          <div class="cv-item"><svg class="y" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>NYSE-listed, S&amp;P 500 company backing — compliance, brand trust, and financial strength built in</div>
+          <div class="cv-item"><svg class="y" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>Highest policyholder retention in the industry — maximizing your residual income stability</div>
+          <div class="cv-item"><svg class="y" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>National recognition, incentive trips, bonuses at every level</div>
+        </div>
+      </div>
+      <div class="cv-card them">
+        <h3>Independent Broker / Other Carriers</h3>
+        <div class="cv-items">
+          <div class="cv-item"><svg class="n" viewBox="0 0 24 24"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>Build your own systems, buy your own tech, figure out compliance alone</div>
+          <div class="cv-item"><svg class="n" viewBox="0 0 24 24"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>Cold market prospecting — you fund your own lead generation</div>
+          <div class="cv-item"><svg class="n" viewBox="0 0 24 24"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>No unified training system — you're starting from scratch every time</div>
+          <div class="cv-item"><svg class="n" viewBox="0 0 24 24"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>Limited mentorship structure — often isolated, especially as a new agent</div>
+          <div class="cv-item"><svg class="n" viewBox="0 0 24 24"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>Policy features vary widely — many lack the elite riders that drive long-term retention</div>
+          <div class="cv-item"><svg class="n" viewBox="0 0 24 24"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>Brand recognition limited — harder to build trust with new clients quickly</div>
+          <div class="cv-item"><svg class="n" viewBox="0 0 24 24"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>Residual income volatility — no organizational infrastructure protecting your book</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- RESIDUAL INCOME -->
+<section class="residual" id="residual">
+  <div class="si">
+    <div class="resgrid">
+      <div class="resl">
+        <div class="eyebrow">The Long Game · Reap What You Sow</div>
+        <h2>Residual Income.<br/><span>The Income That Never Stops Growing.</span></h2>
+        <p>Most careers reset to zero every month. You grind, you earn, and then Monday comes and the clock starts over. <strong>Not here.</strong> In this business, every policy you write adds a layer to an income foundation that builds beneath you — month after month, year after year — whether you're working or not.</p>
+        <p>This is the rare opportunity to <strong>never start over from scratch again.</strong> You reap what you sow — and unlike most industries, what you planted last year is still bearing fruit today. Your income doesn't just restart each month: it <em>grows</em> from where it already is.</p>
+        <p>The life insurance industry is one of the most stable financial sectors in existence. People don't cancel life insurance — especially policies with <strong>locked-in rates, guaranteed cash value, and elite built-in features</strong> like Waiver of Premium and Automatic Loan Provision. Our industry-leading retention rates mean your renewals are as close to guaranteed income as the financial world offers. <strong>More reliable than a 401K. More consistent than the stock market. Better long-term ROI than most retirement plans — with a death benefit protecting your beneficiaries if something happens to you.</strong></p>
+        <div class="rfs">
+          <div class="rf"><svg viewBox="0 0 24 24"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 000 7h5a3.5 3.5 0 010 7H6"/></svg><div><strong>Vesting Starts Immediately — Day One</strong><span>You begin vesting from your very first policy. No waiting period, no minimum tenure to start earning renewals</span></div></div>
+          <div class="rf"><svg viewBox="0 0 24 24"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg><div><strong>+10% Vesting Per Year · 100% at Year 10</strong><span>Your vested percentage increases by 10% each year — reaching full 100% vesting at the 10-year mark, permanently, for life</span></div></div>
+          <div class="rf"><svg viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg><div><strong>Fully Vested = Yours for Life — Paid to Beneficiaries if Needed</strong><span>At 10 years, your renewals belong to you regardless of future career decisions — and are paid to your beneficiaries if something happens to you</span></div></div>
+          <div class="rf"><svg viewBox="0 0 24 24"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg><div><strong>Personal + Override Renewals Compound Together</strong><span>Your production and every producer you develop both grow your renewal income — the agency multiplier is where real wealth is built</span></div></div>
+          <div class="rf"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/></svg><div><strong>Industry-Leading Retention Backed by Our Policy Design</strong><span>Locked-in rates, Automatic Loan Provision, and Waiver of Premium ensure policies stay in force — protecting your income stability like no other carrier can match</span></div></div>
+        </div>
+      </div>
+      <div class="cv">
+        <h4>Vesting Schedule &amp; Compounding Growth</h4>
+        <div class="sub">Your residual income ownership increases every single year</div>
+        <div class="brs">
+          <div class="br"><span class="br-yr">Yr 1</span><div class="br-bg"><div class="br-fill" style="width:10%;background:linear-gradient(to right,var(--garnet),var(--garnet2))">10%</div></div></div>
+          <div class="br"><span class="br-yr">Yr 2</span><div class="br-bg"><div class="br-fill" style="width:20%;background:linear-gradient(to right,var(--garnet2),#7B2030)">20%</div></div></div>
+          <div class="br"><span class="br-yr">Yr 3</span><div class="br-bg"><div class="br-fill" style="width:30%;background:linear-gradient(to right,#7B2030,#8B4020)">30%</div></div></div>
+          <div class="br"><span class="br-yr">Yr 4</span><div class="br-bg"><div class="br-fill" style="width:40%;background:linear-gradient(to right,#8B4020,var(--gold3))">40%</div></div></div>
+          <div class="br"><span class="br-yr">Yr 5</span><div class="br-bg"><div class="br-fill" style="width:50%;background:linear-gradient(to right,var(--gold3),#B07828)">50% — 5-yr payout begins</div></div></div>
+          <div class="br"><span class="br-yr">Yr 6</span><div class="br-bg"><div class="br-fill" style="width:60%;background:linear-gradient(to right,#B07828,var(--gold))">60%</div></div></div>
+          <div class="br"><span class="br-yr">Yr 7</span><div class="br-bg"><div class="br-fill" style="width:70%;background:linear-gradient(to right,var(--gold),#C8A030)">70%</div></div></div>
+          <div class="br"><span class="br-yr">Yr 8</span><div class="br-bg"><div class="br-fill" style="width:80%;background:linear-gradient(to right,#C8A030,var(--gold2))">80%</div></div></div>
+          <div class="br"><span class="br-yr">Yr 9</span><div class="br-bg"><div class="br-fill" style="width:90%;background:linear-gradient(to right,var(--gold2),#F0C050)">90%</div></div></div>
+          <div class="br"><span class="br-yr">Yr 10+</span><div class="br-bg"><div class="br-fill" style="width:100%;background:linear-gradient(to right,var(--gold),var(--gold2))">100% · FULLY VESTED FOR LIFE</div></div></div>
+        </div>
+        <div class="vn"><p><strong>Vesting starts Day One — growing 10% every year.</strong> At year 10, your renewals are <strong>100% yours forever</strong> — paid to you for life and to your <strong>beneficiaries</strong> if something happens to you. No stock, 401K, or retirement plan offers this combination of growth, stability, guaranteed payout and legacy protection. <em>This is what it means to build something that truly lasts.</em></p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- LEADERSHIP -->
+<section class="leadership" id="leadership">
+  <div class="si">
+    <div class="lh">
+      <div class="eyebrow center">Surace Smith &amp; Partners Organization</div>
+      <h2>The Leadership <span>Behind the Team.</span></h2>
+      <p>We stand on the shoulders of giants. The Hunter Team operates within one of Globe Life American Income Division's most decorated organizations — with national champions, record-breaking MGAs, and a culture of mentorship that produces leaders at every level.</p>
+    </div>
+    <div class="founder-grid">
+      <div class="fcard"><div class="fcard-ph"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.6-7 8-7s8 3 8 7"/></svg></div><h3>Jim Surace</h3><div class="ftitle">Founding Partner · AO of the Year 2006 &amp; 2008 · 10+ Business Owners Developed</div><p>A real estate professional who seized the AIL opportunity when the market shifted — and never looked back. Jim built a 12,000 sq ft office, developed over 10 Business Owners, and has spent decades investing in organizations like the Jesus Film Project, LOVE INC., and community ministries across the country. <strong>"This position has allowed me to fulfill a purpose greater than myself."</strong></p></div>
+      <div class="fcard"><div class="fcard-ph"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.6-7 8-7s8 3 8 7"/></svg></div><h3>Marcus Smith</h3><div class="ftitle">Partner · With AIL Since Age 19 · Over Two Decades of Servant Leadership</div><p>Marcus joined as an intern at 19 — drawn immediately to AIL's mission of serving blue-collar families and working-class Americans. Over two decades later, he's built one of the organization's most recognized agencies with an unwavering passion for <strong>labor unions, credit unions, and the communities that keep America running.</strong></p></div>
+      <div class="fcard"><div class="fcard-ph"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.6-7 8-7s8 3 8 7"/></svg></div><h3>Matthew Parks</h3><div class="ftitle">Partner · Multiple National Convention Honoree · Kent State Finance, B.S. 2003</div><p>Recruited to AIL watching his younger brother excel early. Multiple-time national Convention top leader. Deeply involved in children's charities and cancer research. <strong>"What's most rewarding — after hitting my own financial goals — is helping others do the same."</strong> A mentor whose standard is contagious.</p></div>
+      <div class="fcard"><div class="fcard-ph"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.6-7 8-7s8 3 8 7"/></svg></div><h3>Marc Salvaggi</h3><div class="ftitle">Partner · U.S. Navy Veteran · 5 National Titles · All-Time MGA Annual Premium Record</div><p>Navy SW3 who joined AIL while on active duty — and went on to surpass the all-time MGA Annual Life Premium record with 5 national titles. His agency actively supports local food banks. <strong>"See yourself as a blank canvas. AIL gives you the chance to create the opportunity that is right for you."</strong></p></div>
+    </div>
+
+    <!-- ADDITIONAL SSPS LEADERS -->
+    <div class="support-head">
+      <h3>The Full <span>Leadership Roster</span></h3>
+      <p>Every leader in this organization is accessible, invested, and actively building alongside you — from day one.</p>
+    </div>
+    <div class="scard-grid">
+      <div class="scard"><div class="scard-ph"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.6-7 8-7s8 3 8 7"/></svg></div>
+        <div class="role-chip">Partner · SGA</div>
+        <h4>Dan Hartwig</h4><div class="stitle">Partner (SGA) · Top 5 MGA Company-Wide 2017 · University of Dayton Finance, 2006</div>
+      <p>A financial services consultant who left a $70K salary in 2008 to bet on himself — and was promoted to Master General Agent within his first year. Dan quickly built the Toledo, Ohio territory into one of the most competitive in the company, earning recognition as a <strong>Top 5 MGA company-wide in 2017</strong>. His philosophy is simple and non-negotiable: <em>"Development precedes all growth. Stay hungry, humble, and open to coaching."</em> In his personal time, Dan develops the mind, body, and spirit — and serves as a financial mentor with the <strong>In His Steps Foundation</strong>, teaching Christian stewardship and estate planning. His faith and his business are inseparable.</p></div>
+      <div class="scard"><div class="scard-ph"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.6-7 8-7s8 3 8 7"/></svg></div>
+        <div class="role-chip">Partner · SGA</div>
+        <h4>Mike Paragiou</h4><div class="stitle">Partner (SGA) · Joined AIL 2013 · Hospitality Industry Background</div>
+      <p>Mike came from the hospitality industry — a world built on service, connection, and reading people. When a friend showed him AIL's growth potential in 2013, he bet on himself and never looked back. Today, Mike leads with high enthusiasm, vision, and an exceptional ability to <strong>spot talented individuals and build elite teams</strong>. His organization runs on three pillars: leadership, training, and systems. He creates a fast-paced, competitive culture where hard work and fun go hand in hand — renting out pro sports facilities, organizing team trips, and investing genuine care into every agent's personal and professional goals. Outside of work, Mike coaches his son's sports teams and competes in Brazilian jiu-jitsu.</p></div>
+      <div class="scard"><div class="scard-ph"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.6-7 8-7s8 3 8 7"/></svg></div>
+        <div class="role-chip">RGA</div>
+        <h4>Arturo Romero</h4><div class="stitle">Regional General Agent (RGA) · One of the Youngest Executive Directors in the Organization</div>
+      <p>Arturo is one of the youngest Executive Directors inside a nationally recognized life insurance organization — and he didn't get there through connections or shortcuts. <strong>He learned sales through execution, followed the system, and built his career by simply doing the work.</strong> Today he runs a fully remote organization, trains leaders across the country, and develops people who want real income and real growth. What separates Arturo is simple: he's active in the business daily, teaches the exact system he used to win, and builds through discipline — not hype. His philosophy: <em>"If you bring the work ethic, I bring the system."</em> He is intentionally selective about who he works with — because quality always beats volume.</p></div>
+      <div class="scard"><div class="scard-ph"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.6-7 8-7s8 3 8 7"/></svg></div>
+        <div class="role-chip">RGA</div>
+        <h4>Connor O'Donnell</h4><div class="stitle">Regional General Agent (RGA) · Record-Breaking Convention Award Winner · John Carroll University · Las Vegas, NV</div>
+      <p>A John Carroll University graduate who came to AIL after a career in music festival marketing — and quickly discovered that the same skills driving audiences to events could drive families to the protection they needed. Connor has become one of the most decorated performers in the organization's history: a <strong>record-breaking, multi-year convention stage walker</strong> who has earned countless national awards and accolades for personal production and team leadership. Consistently topping company-wide recognition programs, Connor brings a competitive, energetic spirit to every agent he develops and every family he serves — always showing that consistent, motivated action produces extraordinary results.</p></div>
+      <div class="scard"><div class="scard-ph"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.6-7 8-7s8 3 8 7"/></svg></div>
+        <div class="role-chip">MGA</div>
+        <h4>Rodrigo Gomez</h4><div class="stitle">Managing General Agent (MGA) · Las Vegas, NV · 2+ Years SSPS · Real Estate Background</div>
+      <p>Hailing from Las Vegas, Nevada, Rodrigo brings over a decade of relationship-first sales experience from a successful career in real estate — where every deal was built on trust, communication, and an ability to connect authentically with people. He joined Surace Smith &amp; Partners over two years ago and experienced <strong>immediate success</strong>, quickly building a reputation for his ability to connect with clients and develop his team with the same personal touch that made him exceptional in real estate. Rodrigo's top-tier relationship-building skills translate directly into long-term client retention and deep-rooted team loyalty — the foundation of a lasting agency.</p></div>
+      <div class="scard"><div class="scard-ph"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.6-7 8-7s8 3 8 7"/></svg></div>
+        <div class="role-chip">GA</div>
+        <h4>Brian Bowers</h4><div class="stitle">General Agent (GA) · Las Vegas, NV · Real Estate Background · Operations &amp; Admin Clarity</div>
+      <p>Also a Las Vegas native with a strong real estate foundation, Brian brings a unique and invaluable blend of field production and <strong>operational clarity</strong> to The Hunter Team. His background in real estate — an industry built on precision, documentation, and process — gives him an exceptional ability to support agents across multiple facets of the business: from clean onboarding and compliance clarity to the systems that keep a growing team running smoothly. Brian is the kind of leader who makes everyone around him more organized, more confident, and more effective — the operational backbone that every high-performing agency needs.</p></div>
+    </div>
+
+    <div class="cbar">
+      <div class="cbl"><h3>Faith, Growth <span>&amp; Good Stewardship.</span></h3><p>From our founding leadership to every agent on this team, the Surace Smith &amp; Partners organization is defined by a culture that goes beyond production targets. We invest in the whole person — mentally, spiritually, and professionally. <strong>"Development precedes all growth."</strong> We believe it, we live it, we build it into everything we do.</p></div>
+      <div class="cvals">
+        <div class="cval"><svg viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg><div><strong>Faith-Driven Purpose</strong><span>Leaders actively invested in ministries, charities, and community organizations beyond the business</span></div></div>
+        <div class="cval"><svg viewBox="0 0 24 24"><path d="M2 3h6a4 4 0 014 4v14a3 3 0 00-3-3H2z"/><path d="M22 3h-6a4 4 0 00-4 4v14a3 3 0 013-3h7z"/></svg><div><strong>Relentless Mentorship</strong><span>Every agent developed personally and professionally with accountability and a clear growth track</span></div></div>
+        <div class="cval"><svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/></svg><div><strong>Tithing &amp; Giving Back</strong><span>Good stewardship is a core value — what's earned is shared with purpose and gratitude</span></div></div>
+        <div class="cval"><svg viewBox="0 0 24 24"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg><div><strong>Constant Growth</strong><span>The building process never stops — you just learn to do it better, faster, and stronger</span></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PHILANTHROPY -->
+<section class="philanthropy" id="philanthropy">
+  <div class="si">
+    <div class="plh">
+      <div class="eyebrow center">#MakeTomorrowBetter</div>
+      <h2>Good Stewardship Is <span>Who We Are.</span></h2>
+      <p>From the founding of American Income Life, giving back has been woven into the DNA of this organization. For us, it's not a PR strategy — it's a biblical conviction. What you earn should serve a purpose larger than yourself.</p>
+    </div>
+    <div class="pgrid2">
+      <div class="phil"><svg viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/></svg><h3>Feed the City</h3><p>When our agents visit communities and attend conventions, we partner with local food banks through the <strong>Feed the City initiative</strong> — collecting non-perishable food donations and hands-on volunteer hours. Each holiday season, our offices collect toys for children in need. When disaster strikes, AIL is on the front lines.</p></div>
+      <div class="phil"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 010 20M12 2a15.3 15.3 0 000 20"/></svg><h3>Drilling Wells in Africa</h3><p>Through the <strong>Closer to the Heart</strong> program and individual agency philanthropic efforts, members of our organization have contributed to drilling clean water wells in Africa — providing clean, sanitary water to communities where access to it changes everything. <strong>This is stewardship with eternal impact.</strong></p></div>
+      <div class="phil"><svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/></svg><h3>Child Safe Kit Program</h3><p>Our Child Safe Kit community outreach program — endorsed by the IUPA and AFT — is one of the most important initiatives we run. <strong>Every kit distributed is a child better protected.</strong> This is personal mission work that happens because of the resources this business provides.</p></div>
+      <div class="phil"><svg viewBox="0 0 24 24"><path d="M12 2L3 7v6c0 5.25 3.75 10.15 9 11.25C17.25 23.15 21 18.25 21 13V7L12 2z"/></svg><h3>Make Tomorrow Better</h3><p>Globe Life's <strong>Make Tomorrow Better</strong> program challenges agency owners across the country to raise funds for local charities at national conventions — turning what could be just a company event into a community impact moment. Thousands have been given directly to organizations serving children, healthcare, and community development.</p></div>
+      <div class="phil"><svg viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg><h3>Closer to the Heart</h3><p>Torchmark / Globe Life's long-term humanitarian initiative — <strong>providing hands-on and financial support to communities where our associates live, work, and visit.</strong> From Arizona backpack food programs for at-risk children to minority entrepreneurship funding — giving permeates every facet of AIL.</p></div>
+      <div class="phil"><svg viewBox="0 0 24 24"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 000 7h5a3.5 3.5 0 010 7H6"/></svg><h3>Faith-Based Tithing</h3><p>Good stewardship is a core value of The Hunter Team and the broader organization. <strong>We tithe because we believe what we earn is a trust, not a trophy.</strong> From personal giving to organizational contributions, the belief that a portion of every harvest belongs to something larger than ourselves drives how we lead, build, and give.</p></div>
+    </div>
+    <div class="tithe-box">
+      <div class="tb-left">
+        <h3>We Build Riches <span>to Change the World.</span></h3>
+        <p>Jim Surace said it best: <em>"This position has allowed me to fulfill a purpose greater than myself and given me an income that will extend to impact generations. It's an amazing position of influence where you build riches while changing the world through impacting and improving lives."</em></p>
+        <p>That's the spirit behind every policy written, every agent developed, and every dollar tithed on The Hunter Team.</p>
+        <div class="tb-scripture">
+          <p>"Give, and it will be given to you. A good measure, pressed down, shaken together and running over, will be poured into your lap."</p>
+          <cite>— Luke 6:38</cite>
+        </div>
+      </div>
+      <div class="tb-right">
+        <div class="tb-stat"><svg viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/></svg><div><strong>Food Banks &amp; Toy Drives</strong><span>Every visit, every convention, every gathering is an opportunity to give something back to the community around us</span></div></div>
+        <div class="tb-stat"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/></svg><div><strong>Clean Water in Africa</strong><span>Agency leaders contributing to well-drilling initiatives that provide clean water to communities across East Africa</span></div></div>
+        <div class="tb-stat"><svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/></svg><div><strong>Child Safe Kit Outreach</strong><span>Thousands of kits distributed to families, schools, and community centers across North America</span></div></div>
+        <div class="tb-stat"><svg viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg><div><strong>Faith-Based Tithing Culture</strong><span>What we earn is a trust, not a trophy — good stewardship is non-negotiable in how we lead</span></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MISSION -->
+<section class="mission" id="mission">
+  <div class="si">
+    <div class="mig">
+      <div class="mitext">
+        <div class="eyebrow">Our North Star</div>
+        <h2>Family First. <span>Always.</span></h2>
+        <p>The Hunter Team was built because <strong>every family deserves to be found, protected, and left better than we found them.</strong> That's the standard — in every virtual meeting, every consultation, and every conversation.</p>
+        <p>Whether you're a working parent who needs peace of mind, or a driven professional who needs a career without a ceiling — <strong>this is where both paths lead.</strong></p>
+        <div class="mvals">
+          <div class="mv"><svg viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/></svg><div><strong>Work From Anywhere</strong><span>100% virtual freedom — build your life and career around what actually matters to you</span></div></div>
+          <div class="mv"><svg viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg><div><strong>Make Work Your Ministry</strong><span>Every family protected is a legacy secured — this career has an impact that outlasts the commission</span></div></div>
+          <div class="mv"><svg viewBox="0 0 24 24"><path d="M12 2L3 7v6c0 5.25 3.75 10.15 9 11.25C17.25 23.15 21 18.25 21 13V7L12 2z"/></svg><div><strong>Leave Families Better</strong><span>Our consultative, zero-pressure approach ensures every family walks away more secure than when we found them</span></div></div>
+        </div>
+        <div class="hashtags">
+          <a href="#" class="hashtag">#OpportunityUnlimited</a>
+          <a href="#" class="hashtag">#GlobeLifeStyle</a>
+          <a href="#" class="hashtag">#TheHunterTeam</a>
+          <a href="#" class="hashtag">#ProtectYourPack</a>
+          <a href="#" class="hashtag">#MakeTomorrowBetter</a>
+          <a href="#" class="hashtag">#ValuingLife</a>
+          <a href="#" class="hashtag">#TrackingTalent</a>
+          <a href="#" class="hashtag">#MakeWorkYourMinistry</a>
+          <a href="#" class="hashtag">#AIL</a>
+          <a href="#" class="hashtag">#GlobeLife</a>
+        </div>
+      </div>
+      <div class="miq">
+        <blockquote>"This isn't about selling insurance. It's about making sure that when life hits hard — and it always does — <strong>the people you love aren't left to face it alone.</strong> Every family I meet deserves that. Every agent I develop deserves that. That's why we hunt."</blockquote>
+        <cite>Hunter Pruett · Agency Leader, The Hunter Team</cite>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-band" id="apply">
+  <div class="si"><div class="ctabi">
+    <div class="eyebrow center" style="color:rgba(242,237,216,.4)">#OpportunityUnlimited</div>
+    <h2>The Hunt <span>Starts Now.</span></h2>
+    <p>Free benefits, elite coverage, or a career without a ceiling — The Hunter Team is ready. Schedule your free virtual meeting and start the conversation today.</p>
+    <div class="ctad">
+      <a href="#" class="btn-cream">Claim My Free Benefits</a>
+      <a href="#" class="btn-ghost">Join the Team →</a>
+    </div>
+  </div></div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="fg">
+    <div class="fb">
+      <a href="#" class="logo-wrap"><span class="logo-main">The <em>Hunter</em> Team</span><span class="logo-sub">Globe Life · American Income Division</span></a>
+      <p>Tracking talent. Scoping out opportunities. Valuing life. A faith-driven, family-first team committed to leaving every family better than we found them — wherever you are in the world.</p>
+      <div class="fh"><span class="fhash">#OpportunityUnlimited</span><span class="fhash">#GlobeLifeStyle</span><span class="fhash">#MakeTomorrowBetter</span><span class="fhash">#TheHunterTeam</span></div>
+    </div>
+    <div class="fcol"><h5>For Families</h5><ul><li><a href="#">Free Benefits Package</a></li><li><a href="#">Whole Life Coverage</a></li><li><a href="#">Cancer Protection</a></li><li><a href="#">Child Coverage</a></li><li><a href="#">Income Protection</a></li><li><a href="#">Elite Policy Features</a></li></ul></div>
+    <div class="fcol"><h5>For Agents</h5><ul><li><a href="#">Join the Team</a></li><li><a href="#">Career Track</a></li><li><a href="#">Residual Income</a></li><li><a href="#">License Discount</a></li><li><a href="#">Training &amp; Mentorship</a></li><li><a href="#">Leadership Opportunities</a></li></ul></div>
+    <div class="fcol"><h5>The Organization</h5><ul><li><a href="#">About Hunter</a></li><li><a href="#">Surace Smith &amp; Partners</a></li><li><a href="#">Globe Life AIL</a></li><li><a href="#">Philanthropy</a></li><li><a href="#">Instagram</a></li><li><a href="https://www.linkedin.com/in/hupru/" target="_blank">LinkedIn</a></li></ul></div>
+  </div>
+  <div class="fbot">
+    <p>© 2025 The Hunter Team · Globe Life American Income Division · All rights reserved · Coverage subject to qualification · Not available in all states</p>
+    <span>TRACKING TALENT · SCOPING OUT OPPORTUNITIES · VALUING LIFE</span>
+  </div>
+</footer>
+</body>
+</html>
